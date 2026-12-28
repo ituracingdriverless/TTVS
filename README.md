@@ -2,8 +2,8 @@
 <a href="https://imgbb.com/"><img src="https://cdn.webshopapp.com/shops/94414/files/54949672/turkey-flag-icon-free-download.jpg" alt="turkey-flag-icon-32" border="0" height=32 ></a><small> Trafik İşaretleri Veri Seti </small> <br>
 <sub> <i> Veri seti paylaştıkça çoğalır! </i></sub>
 
-![Amount of Katılımcı 32](https://img.shields.io/badge/Katılımcı-32-green.svg)
-![Amount of labeled Görüntü 33764](https://img.shields.io/badge/Görüntü-33764-blue.svg)
+![Katılımcı 73](https://img.shields.io/badge/Katılımcı-73-green.svg)
+![Görüntü 60578](https://img.shields.io/badge/Görüntü-60578-blue.svg)
 
 #### Veri seti kullanıma tekrar açılmıştır!!
 
@@ -16,13 +16,24 @@ Merak etmeyin, levha satın almanıza gerek yok. Google Haritalar üzerinden tü
 
 ## Veri setine nasıl katkıda bulunurum?
 
-1. [Mail ile iletişime geçin](mailto:ituracingdriverless@gmail.com): ituracingdriverless@gmail.com
-1. Etiketlediğiniz görüntüleri sizin ile paylaştığımız Google Fotoğraflar albümüne ekleyin. Görüntüler zip formatında paylaşılabilir.
-1. Bu depoyu (repository) forklayın. 
-1. Tüm etiket dosyalarını forkladığınız depoya yükleyin.
-    1. Etiketleriniz sınıf (class) isimleri yerine indis kullanıyorsa lütfen bunu belirtin: Örnek olarak `ITU-RacingDriverless` dizinine bakabilirsiniz.
-    
-1. Pull request açın. 
+1. Bize yazın: [ituracingdriverless@gmail.com](mailto:ituracingdriverless@gmail.com). Drive'da size bir yükleme klasörü açalım.
+1. Görüntülerinizi bu klasöre yükleyin.
+1. Bu depoyu (repository) forklayın ve takımınızın adıyla bir klasör açın:
+    ```
+    TakımAdı/
+      README.md
+      labels/
+        goruntu1.txt
+        goruntu2.txt
+    ```
+1. Etiketleri YOLO biçiminde `labels` klasörüne koyun. Her satır bir kutu: `sınıf x_merkez y_merkez genişlik yükseklik`. Koordinatlar 0 ile 1 arasında olmalı.
+1. Etiket ve görüntü aynı adı taşımalı: `goruntu1.jpg` için `goruntu1.txt`.
+1. `README.md` içine kullandığınız sınıf numaralarını ve isimlerini yazın. Örnek olarak [ITU-RacingDriverless](ITU-RacingDriverless/README.md) klasörüne bakabilirsiniz.
+1. Pull request açın. Etiketler otomatik kontrol edilir, hata çıkarsa düzeltip aynı branch'e göndermeniz yeterli.
+
+Görüntüleri ve zip dosyalarını depoya koymayın, onlar Drive'da duruyor.
+
+Göndermeden önce kendiniz de kontrol edebilirsiniz: `python araclar/etiket_kontrol.py`
 
 Daha önce PR yapmamış iseniz lütfen [tıklayın](https://youtu.be/N_qEmSRsFlI).
 <h4>Eklediğiniz görüntüler ve etiketler gözden geçirildikten sonra <b>veri setinin tamamına</b> erişiminiz sağlanacaktır.</h4>
@@ -31,42 +42,85 @@ Daha önce PR yapmamış iseniz lütfen [tıklayın](https://youtu.be/N_qEmSRsFl
 
 ## Katılımcılar
 
+Sınıf numaraları takıma göre değişiyor, her takımın listesi kendi klasöründeki README'de. Klasör düzeni değişmeden önceki hali [v1](https://github.com/ituracingdriverless/TTVS/tree/v1) etiketinde.
 
-| Katılımcı                   | Görüntü | Etiket |
-|-----------------------------|:-------:| -----: |
-| ITU Racing Driverless       |  1264   | 3047   |[url=https://hizliresim.com/Kq0T6y][img]https://i.hizliresim.com/Kq0T6y.png[/img][/url]
-| GTU                         |  10919  | 15478    |
-| Fesleğen                    |   500   | 534    |
-| KU AIRS                     |   510   | 550 |
-| YTU AESK                    |  1171   | 2788 |
-| EVA Otonom                  |   846   | 1410 | 
-| BOUN BURST                  |   509   | 509 |
-| CUKUROVA Hidromobil         |  1201   | 1764 |
-| SavHascelik                 |   517   | 524 |
-| AITT                        |   515   | 652 |
-| BTU Elektronomi             |   500   | 500|
-| SUBU-AISET                  |   633   | 633 |
-| GobeklitepeOSAT             |   550   | 744 |
-| ITU GAE                     |   600   | 954 |
-| TTTech Auto Turkey          |   624   | 1064 |
-| ROTA Akdeniz                |   500   | 500
-| Yeditepe Automotive         |   522   | 659 |
-| Team IMU                    |   520   | 714 |
-| Kasva                       |   543   | 872 |
-| Raclab Sigun                |   504   | 523 |
-| ACAR                        |   764   | 897 |
-| Kızılelma                   |  1278   | 1996 |
-| ROTA Marmara                |   500   | 500 |
-| YTU Astrid                  |   572   | 579 |
-| Duscart Dumlupınar          |   843   | 993 |
-| HK Tech                     |  1134   | 1744 |
-| Simsek Mcqueen              |   501   | 829 | 
-| AI2X                        |   796   | 1872 |
-| UludagOTAGG                 |   500   | 1222 |
-| AKÜ Bilgisayar Mühendisliği |   510   | 597 |
-| VoltaTeam                   |   593   | 1103 |
-| ISA REVO                    |   500   | 500 |
-| Parabol                     |   511   | 511  |
+
+| Katılımcı | Görüntü | Etiket |
+|---|---:|---:|
+| [ITU Racing Driverless](ITU-RacingDriverless) | 1264 | 1908 |
+| [1.5 Adana Otonom](1.5%20Adana%20Otonom) | 559 | 953 |
+| [AFZ01](AFZ01) | 527 | 860 |
+| [AI2X](AI2X) | 796 | 1872 |
+| [AITT](AITT) | 515 | 722 |
+| [ASU](ASU) | 500 | 758 |
+| [ACAR](Acar) | 481 | 616 |
+| [AKÜ Bilgisayar Mühendisliği](Ak%C3%BC_Bilgisayar_M%C3%BChendisli%C4%9Fi) | 510 | 597 |
+| [Alkanlar](Alkanlar) | 705 | 840 |
+| [Atilim Racing-AV](Atilim%20Racing-AV) | 544 | 1204 |
+| [BOUN BURST](BURST) | 510 | 511 |
+| [Basarsoft](Basarsoft) | 1097 | 1315 |
+| [BeeM](BeeM) | 996 | 1289 |
+| [BeeRide](BeeRide) | 514 | 531 |
+| [Bilkent BPC Turtle](Bilkent_BPC_Turtle) | 520 | 520 |
+| [Biruni Üni -Gencer](Biruni%20%C3%9Cni%20-Gencer) | 125 | 134 |
+| [Bit](Bit) | 523 | 780 |
+| [BTU Elektronomi](Btu-Elektronomi) | 500 | 501 |
+| [CeitssLab](CeitssLab) | 745 | 1055 |
+| [CUKUROVA Hidromobil](Cukurova_Hidromobil) | 1201 | 1763 |
+| [DTSIS](DTSIS) | 564 | 673 |
+| [Duscart Dumlupınar](DUSCART) | 842 | 992 |
+| [Dukate](Dukate) | 502 | 502 |
+| [ETOTEK ErciyesOtonom](ETOTEK%20ErciyesOtonom) | 3802 | 3784 |
+| [EVA Otonom](EVA-Otonom) | 846 | 1410 |
+| [Fesleğen](Feslegen) | 499 | 533 |
+| [GMOAT](GMOAT) | 503 | 693 |
+| [GTU](GTU) | 10919 | 14185 |
+| [GobeklitepeOSAT](GobeklitepeOSAT) | 550 | 744 |
+| [GumusArge](GumusArge) | 503 | 646 |
+| [HK Tech](HK-Tech) | 1134 | 2246 |
+| [HUMA](HUMA) | 738 | 921 |
+| [HUNKAR](HUNKAR) | 570 | 599 |
+| [ISA REVO](ISA_REVO) | 500 | 521 |
+| [ITU GAE](ITU-GAE) | 600 | 954 |
+| [KATOT](KATOT) | 513 | 664 |
+| [KU AIRS](KU-AIRS-Spark) | 508 | 532 |
+| [KUDRET](KUDRET) | 590 | 1010 |
+| [Kasva](Kasva) | 543 | 872 |
+| [Kızılelma](K%C4%B1z%C4%B1l-Elma) | 1279 | 1996 |
+| [METU Funtastics](METU_Funtastics) | 556 | 563 |
+| [Marmarover](Marmarover) | 511 | 719 |
+| [Moonlox](Moonlox) | 500 | 651 |
+| [Mostra](Mostra) | 1308 | 1600 |
+| [Noodles](Noodles) | 504 | 692 |
+| [Nova Drive](Nova%20Drive) | 507 | 520 |
+| [ODTU TEK](ODTU_TEK) | 504 | 914 |
+| [Parabol](Parabol) | 511 | 964 |
+| [Raclab Sigun](RACLAB-Sigun) | 503 | 716 |
+| [ROTA Akdeniz](ROTA_Akdeniz) | 500 | 501 |
+| [ROTA Marmara](RoTa%20Marmara) | 500 | 501 |
+| [SDU-OtoTech](SDU-OtoTech) | 507 | 693 |
+| [SUBU-AISET](SUB%C3%9C-AISET) | 633 | 1250 |
+| [SamRobotik](SamRobotik) | 524 | 551 |
+| [Simsek Mcqueen](SimsekMcqueen) | 498 | 897 |
+| [TEAM-Biruni](TEAM-Biruni) | 520 | 782 |
+| [Team IMU](TEAM-IMU) | 520 | 583 |
+| [TTTech Auto Turkey](TTTechAuto) | 515 | 1064 |
+| [TrafficEye](TrafficEye) | 506 | 1210 |
+| [UTF-8](UTF-8) | 978 | 1108 |
+| [UludagOTAGG](UludagOTAGG) | 500 | 1222 |
+| [VoltaTeam](VoltaTeam) | 593 | 1103 |
+| [Xenos](Xenos) | 540 | 1591 |
+| [YTU AESK](YTU-AESK) | 1771 | 2788 |
+| [YTU Astrid](YTU-Astrid) | 572 | 579 |
+| [Yeditepe Automotive](Yeditepe-Automotive) | 522 | 659 |
+| [emreekiz](emreekiz) | 501 | 579 |
+| [erdituna](erdituna) | 502 | 613 |
+| [mahmouddello](mahmouddello) | 510 | 714 |
+| [moruex](moruex) | 512 | 1198 |
+| [SavHascelik](savhascelik) | 502 | 1668 |
+| [İLTELİS](%C4%B0LTEL%C4%B0S) | 1811 | 2554 |
+| [İYTE BoldPilot](%C4%B0YTE_BoldPilot) | 500 | 500 |
+| **Toplam** | **60578** | **85453** |
 
 
 ![ITU Racing Driverless](https://avatars0.githubusercontent.com/u/60224556?s=200&v=4 "ITU Racing Driverless")
