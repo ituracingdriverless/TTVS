@@ -1,27 +1,19 @@
-## ITU Racing Trafik Levha ve Trafik Işığı Veriseti
+# ITU Racing Driverless
 
-Verisetimizin etiketleri aşağıdaki şekildedir,  `labels` dizininde bulunabilir:
+1264 görüntü, 1908 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-1. dur
-2. durak
-3. sagaDonulmez
-4. solaDonulmez
-5. girilmez
-6. tasitGiremez
-7. parkYasak
-8. park
-9. trafikIsigi
+## Sınıflar
 
------------------------------------------------------
+| No | Sınıf |
+|---:|---|
+| 0 | dur |
+| 1 | durak |
+| 2 | sagaDonulmez |
+| 3 | solaDonulmez |
+| 4 | girilmez |
+| 5 | tasitGiremez |
+| 6 | parkYasak |
+| 7 | park |
+| 8 | trafikIsigi |
 
-YOLO için uygun formattaki etiketler `yoloLabels` dosyası içerisindedir. Etiketler aşağıdaki şekildedir:
-
-0. dur
-1. durak
-2. sagaDonulmez
-3. solaDonulmez
-4. girilmez
-5. tasitGiremez
-6. parkYasak
-7. park
-8. trafikIsigi
+`scripts/drawYolo.py` etiketleri görüntülerin üstüne çizer.
