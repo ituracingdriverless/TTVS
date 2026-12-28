@@ -1,6 +1,6 @@
 # [Team Biruni] - Teknofest Robotaksi Veri Seti Katkısı
 
-Bu dizin, Team Biruni takımı tarafından Teknofest Robotaksi yarışması şartnamesine uygun olarak etiketlenmiş 500 adet görüntünün YOLO formatındaki etiket dosyalarını içermektedir.
+Bu dizin, Team Biruni takımı tarafından Teknofest Robotaksi yarışması şartnamesine uygun olarak etiketlenmiş 520 adet görüntünün YOLO formatındaki etiket dosyalarını içermektedir.
 
 Görseller Google Haritalar üzerinden toplanmıştır. Tüm etiketler YoloBBoxChecker ile kontrol edilmiştir. Etiketlenmiş orijinal görüntüler, proje ekibi tarafından sağlanan Google Drive klasörüne yüklenmiştir.
 
