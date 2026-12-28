@@ -1,11 +1,23 @@
 # Mostra
 
-Her levha kendi klasöründe. Aynı ad birkaç klasörde geçtiği için ayrı duruyorlar. Bir görüntüde sadece klasörün adındaki levha etiketli.
+1308 görüntü, 1600 etiket. Etiketler YOLO biçiminde, her parça kendi klasöründe.
 
-| No | Sınıf | Klasör | Görüntü | Etiket |
-|---:|---|---|---:|---:|
-| 0 | döner kavşak | `doner_kavsak/labels` | 499 | 608 |
-| 1 | kırmızı ışık | `kirmizi_isik/labels` | 48 | 107 |
-| 2 | sağa dönülmez | `saga_donulmez/labels` | 328 | 330 |
-| 3 | sola dönülmez | `sola_donulmez/labels` | 359 | 376 |
-| 4 | yeşil ışık | `yesil_isik/labels` | 74 | 179 |
+Her levha kendi klasöründe, çünkü aynı ad birkaç klasörde geçiyor. Bir görüntüde sadece klasörün adındaki levha etiketli.
+
+| Klasör | Görüntü | Etiket |
+|---|---:|---:|
+| `doner_kavsak/labels` | 499 | 608 |
+| `kirmizi_isik/labels` | 48 | 107 |
+| `saga_donulmez/labels` | 328 | 330 |
+| `sola_donulmez/labels` | 359 | 376 |
+| `yesil_isik/labels` | 74 | 179 |
+
+## Sınıflar
+
+| No | Levha | Etiket |
+|---:|---|---:|
+| 12 | Sola Dönülmez | 377 |
+| 21 | Sağa Dönülmez | 329 |
+| 27 | Ada Etrafında Dönünüz | 608 |
+| 67 | Yeşil Işık | 179 |
+| 68 | Kırmızı Işık | 107 |

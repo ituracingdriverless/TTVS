@@ -4,7 +4,7 @@
 
 ## Sınıflar
 
-| No | Sınıf |
-|---:|---|
-| 0 | yeşil ışık |
-| 2 | yaya geçidi |
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 67 | Yeşil Işık | 202 | 0 |
+| 126 | Yaya Geçidi Çizgisi | 361 | 2 |

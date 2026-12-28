@@ -1,26 +1,23 @@
-# KU AIRS: SPARK Türkiye Trafik İşaretleri Veri Seti
+# KU AIRS: SPARK
 
-Dataset YOLO formatinda txt dosyalari halindedir.
-Sinif isimleri alt tarafta belirtilmistir.
-Toplam 510 görüntü, 550 label vardir.
+508 görüntü, 532 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-## Class Names 
+## Sınıflar
 
-1. Giris olmayan yol
-2. Tasit trafigine kapali yol
-3. Ileri ve sola mecburi yön
-4. Ileri ve saga mecburi yön
-5. Ilerden sola mecburi yön
-6. Hiz sinirlamasi sonu (20 km/saat)
-7. Azami hiz sinirlamasi (30 km/saat)
-8. Azami hiz sinirlamasi (20 km/saat)
-9. Ileriden saga mecburi yön
-10. Saga dönülmez
-11. Sola dönülmez
-12. Dur
-13. kirmizi isik
-14. yesil isik
-15. durak
-16. park yasak
-17. park edilebilir
-18. dumduz gidiniz
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 1 | İleri Ve Sağa Mecburi Yön | 17 | 3 |
+| 12 | Sola Dönülmez | 68 | 10 |
+| 14 | İleri Ve Sola Mecburi Yön | 57 | 2 |
+| 21 | Sağa Dönülmez | 47 | 9 |
+| 25 | Park Etmek Yasaktır | 43 | 15 |
+| 30 | Girişi Olmayan Yol | 47 | 0 |
+| 40 | Dur | 16 | 11 |
+| 41 | İleri Mecburi Yön | 2 | 17 |
+| 56 | Park Yeri | 9 | 16 |
+| 57 | Durak | 23 | 14 |
+| 59 | Azami Hız Sınırlaması 20 | 17 | 5, 7 |
+| 60 | Azami Hız Sınırlaması 30 | 23 | 6 |
+| 67 | Yeşil Işık | 96 | 13 |
+| 68 | Kırmızı Işık | 66 | 12 |
+| 74 | Duraklamak ve Park Etmek Yasaktır | 1 | - |

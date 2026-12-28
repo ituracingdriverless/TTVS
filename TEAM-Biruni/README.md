@@ -1,36 +1,33 @@
-# [Team Biruni] - Teknofest Robotaksi Veri Seti Katkısı
+# TEAM-Biruni
 
-Bu dizin, Team Biruni takımı tarafından Teknofest Robotaksi yarışması şartnamesine uygun olarak etiketlenmiş 520 adet görüntünün YOLO formatındaki etiket dosyalarını içermektedir.
+520 görüntü, 782 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-Görseller Google Haritalar üzerinden toplanmıştır. Tüm etiketler YoloBBoxChecker ile kontrol edilmiştir. Etiketlenmiş orijinal görüntüler, proje ekibi tarafından sağlanan Google Drive klasörüne yüklenmiştir.
+Görüntüler Google Haritalar üzerinden toplandı.
 
-## Sınıf (Class) İndeksleri
+## Sınıflar
 
-YOLO etiket dosyalarında kullanılan sınıf (class) numaraları ve karşılık geldikleri levhalar aşağıda listelenmiştir:
-
-| İndeks | Etiket Adı |
-| :---: | :--- |
-| 0 | UDonusuYasak |
-| 1 | dur |
-| 2 | durak |
-| 3 | girilmez |
-| 4 | hizSiniri30 |
-| 5 | hizSiniri50 |
-| 6 | parkYasak |
-| 7 | parkYeri |
-| 8 | sagDonus |
-| 9 | sagGit |
-| 10 | sagIleriDon |
-| 11 | sagadonulmez |
-| 12 | solDonus |
-| 13 | solGit |
-| 14 | solIleriDon |
-| 15 | solMecbur |
-| 16 | solaDonulmez |
-| 17 | trafikIsigi |
-| 18 | yayaYolu |
-
----
-**Veri Seti Bilgileri:**
-* Toplam Görüntü: 520
-* Format: YOLO Bounding Box `[class_id, x_center, y_center, width, height]`
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 1 | İleri Ve Sağa Mecburi Yön | 71 | 10 |
+| 5 | Yaya Geçidi (Mavi, B-14a) | 12 | 18 |
+| 6 | U Dönüşü Yapılmaz | 1 | 0 |
+| 11 | Yaya Geçidi (Üçgen, T-11) | 4 | - |
+| 12 | Sola Dönülmez | 84 | 16 |
+| 14 | İleri Ve Sola Mecburi Yön | 55 | 14 |
+| 18 | Sağdan Gidiniz | 4 | 9 |
+| 21 | Sağa Dönülmez | 92 | 11 |
+| 25 | Park Etmek Yasaktır | 65 | 6 |
+| 30 | Girişi Olmayan Yol | 131 | 3 |
+| 40 | Dur | 47 | 1 |
+| 43 | Sağa Mecburi Yön | 13 | 8 |
+| 45 | Trafik Lambası (Rengi Belirtilmemiş) | 91 | 17 |
+| 53 | Soldan Gidiniz | 2 | 13 |
+| 56 | Park Yeri | 54 | 7 |
+| 57 | Durak | 22 | 2 |
+| 60 | Azami Hız Sınırlaması 30 | 7 | 4 |
+| 62 | Azami Hız Sınırlaması 50 | 2 | 5 |
+| 70 | İleriden Sola Mecburi Yön | 1 | - |
+| 71 | İleriden Sağa Mecburi Yön | 1 | - |
+| 74 | Duraklamak ve Park Etmek Yasaktır | 14 | - |
+| 75 | Sola Mecburi Yön | 8 | 12 |
+| 83 | Engelli Park Yeri | 1 | - |

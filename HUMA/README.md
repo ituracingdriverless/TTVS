@@ -1,22 +1,23 @@
 # HUMA
 
-738 görüntü, 921 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
+737 görüntü, 920 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
 ## Sınıflar
 
-| No | Sınıf |
-|---:|---|
-| 0 | girisi_olmayan_yol |
-| 1 | azami_hiz_sinirlamasi_30 |
-| 2 | yaya_gecidi |
-| 3 | park |
-| 4 | trafik_isigi |
-| 5 | park_yasaktir |
-| 6 | ileri_ve_saga_mecburi_yon |
-| 7 | saga_donulmez |
-| 8 | sola_donulmez |
-| 9 | azami_hiz_sinirlamasi_20 |
-| 10 | dur |
-| 11 | ada_etrafinda_donus |
-| 12 | ileri_ve_sola_mecburi_yon |
-| 13 | durak |
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 1 | İleri Ve Sağa Mecburi Yön | 66 | 6 |
+| 2 | Okul Geçidi (Mavi, B-14b) | 2 | - |
+| 5 | Yaya Geçidi (Mavi, B-14a) | 70 | 2 |
+| 12 | Sola Dönülmez | 70 | 8 |
+| 14 | İleri Ve Sola Mecburi Yön | 74 | 12 |
+| 21 | Sağa Dönülmez | 59 | 7 |
+| 25 | Park Etmek Yasaktır | 61 | 5 |
+| 27 | Ada Etrafında Dönünüz | 44 | 11 |
+| 30 | Girişi Olmayan Yol | 49 | 0 |
+| 40 | Dur | 80 | 10 |
+| 45 | Trafik Lambası (Rengi Belirtilmemiş) | 124 | 4 |
+| 56 | Park Yeri | 52 | 3 |
+| 57 | Durak | 44 | 13 |
+| 59 | Azami Hız Sınırlaması 20 | 34 | 9 |
+| 60 | Azami Hız Sınırlaması 30 | 91 | 1 |

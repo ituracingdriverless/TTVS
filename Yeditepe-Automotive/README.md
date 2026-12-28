@@ -1,21 +1,19 @@
-# Yeditepe Automotive Türkiye Trafik İşaretleri Veri Seti
+# Yeditepe Automotive
 
+522 görüntü, 659 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
+## Sınıflar
 
-Veri setimizin etiketleri YOLO formatına uygundur.
-
-### Class Names
-
-0. dur
-1. mecburi sag
-2. mecburi sol
-3. ileri ve sag
-4. ileri ve sol
-5. kirmizi isik
-6. durak
-7. girilmez
-8. saga donulmez
-9. sola donulmez
-10. park edilebilir
-11. park edilemez	
-
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 1 | İleri Ve Sağa Mecburi Yön | 29 | 3 |
+| 12 | Sola Dönülmez | 89 | 9 |
+| 14 | İleri Ve Sola Mecburi Yön | 60 | 2, 4 |
+| 21 | Sağa Dönülmez | 68 | 8 |
+| 25 | Park Etmek Yasaktır | 35 | 11 |
+| 30 | Girişi Olmayan Yol | 71 | 7 |
+| 40 | Dur | 119 | 0 |
+| 56 | Park Yeri | 10 | 10 |
+| 57 | Durak | 36 | 6 |
+| 68 | Kırmızı Işık | 120 | 5 |
+| 74 | Duraklamak ve Park Etmek Yasaktır | 22 | 11 |

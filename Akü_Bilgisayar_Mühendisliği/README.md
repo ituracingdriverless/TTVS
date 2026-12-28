@@ -1,31 +1,29 @@
 # AKÜ Bilgisayar Mühendisliği
 
-### Image and Label Overview
-- **Total Images:** 510
-- **Total Labels:** 597
+510 görüntü, 597 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-### Class Counts
-| Class ID | Class Name                 | Count |
-|----------|----------------------------|-------|
-| 0        | 50km-h_sinir               | 35    |
-| 1        | ada_etrafinda_donun        | 32    |
-| 2        | ana_yol_tali_yol           | 51    |
-| 3        | dur                        | 42    |
-| 4        | durak                      | 10    |
-| 5        | durmak_park_yasak          | 44    |
-| 6        | dusuk_banket               | 0     |
-| 7        | giris_yok                  | 28    |
-| 8        | ileri_ve_saga_mecburi      | 26    |
-| 9        | ileri_ve_sola_mecburi      | 33    |
-| 10       | park_yasak                 | 0     |
-| 11       | park_yeri                  | 0     |
-| 12       | saga_donus_yasak           | 7     |
-| 13       | saga_tehlikeli_viraj       | 7     |
-| 14       | sola_donus_yasak           | 35    |
-| 15       | sola_tehlikeli_viraj       | 8     |
-| 16       | trafik_isigi               | 32    |
-| 17       | yaya_gecidi                | 101   |
-| 18       | 30km-h_sinir               | 95    |
-| 19       | saga_mecburi               | 11    |
+## Sınıflar
 
----
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 1 | İleri Ve Sağa Mecburi Yön | 26 | 8 |
+| 4 | Sola Tehlikeli Viraj | 8 | 15 |
+| 5 | Yaya Geçidi (Mavi, B-14a) | 57 | 17 |
+| 9 | Ana Yol Tali Yol Kavşağı (T-22) | 40 | 2 |
+| 11 | Yaya Geçidi (Üçgen, T-11) | 43 | - |
+| 12 | Sola Dönülmez | 35 | 14 |
+| 13 | Okul Geçidi (Üçgen, T-12) | 1 | - |
+| 14 | İleri Ve Sola Mecburi Yön | 33 | 9 |
+| 17 | Sağa Tehlikeli Viraj | 7 | 13 |
+| 21 | Sağa Dönülmez | 7 | 12 |
+| 26 | Işıklı İşaret Cihazı | 32 | 16 |
+| 27 | Ada Etrafında Dönünüz | 27 | 1 |
+| 30 | Girişi Olmayan Yol | 28 | 7 |
+| 40 | Dur | 42 | 3 |
+| 43 | Sağa Mecburi Yön | 11 | 19 |
+| 57 | Durak | 10 | 4 |
+| 60 | Azami Hız Sınırlaması 30 | 95 | 18 |
+| 62 | Azami Hız Sınırlaması 50 | 35 | 0 |
+| 72 | Sağdan Ana Yola Giriş | 11 | - |
+| 74 | Duraklamak ve Park Etmek Yasaktır | 44 | 5 |
+| 79 | Dönel Kavşak (Üçgen, T-24) | 5 | - |

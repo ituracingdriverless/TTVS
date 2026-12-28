@@ -1,21 +1,20 @@
+# ROTA_Akdeniz
 
--500 Adet görüntü etiketlenmiştir.
+500 görüntü, 501 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
--Etiketler YOLO formatındadır.
+## Sınıflar
 
--labels dosyalarındaki indisler aşağıdaki belirtildiği gibidir.
-
-0. azami_20
-1. azami_30
-2. dur
-3. giris_yok
-4. ilerden_saga_mecburi
-5. ilerden_sola_mecburi
-6. ileri_ve_sag
-7. ileri_ve_sol
-8. park
-9. park_edilemez
-10. saga_donulmez
-11. sola_donulmez
-
-
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 1 | İleri Ve Sağa Mecburi Yön | 39 | 6 |
+| 12 | Sola Dönülmez | 77 | - |
+| 14 | İleri Ve Sola Mecburi Yön | 100 | 7 |
+| 21 | Sağa Dönülmez | 65 | - |
+| 30 | Girişi Olmayan Yol | 72 | 3 |
+| 40 | Dur | 47 | 2 |
+| 56 | Park Yeri | 29 | 8 |
+| 59 | Azami Hız Sınırlaması 20 | 8 | 0 |
+| 60 | Azami Hız Sınırlaması 30 | 45 | 1 |
+| 70 | İleriden Sola Mecburi Yön | 4 | 5 |
+| 71 | İleriden Sağa Mecburi Yön | 6 | 4 |
+| 74 | Duraklamak ve Park Etmek Yasaktır | 9 | - |

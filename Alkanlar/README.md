@@ -1,35 +1,22 @@
-# ALKANLAR DATASET
+# Alkanlar
 
-* Dataset tek parça halindedir.
-* Datasetin formatı YOLO için txt formatındadır.
-* Sınıf isimleri belirtilmiştir.
+705 görüntü, 840 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-700 etiketli görüntü bulunmaktadır.
+## Sınıflar
 
-
-
-### YOLO Class Names
-
-0- giris_olmayan_yol
-
-1- azami_hiz_sinirlamasi_30
-
-2- durak
-
-3- ileri_ve_saga_mecburi_yon
-
-4- ileri_Ve_sola_mecburi_Yon
-
-5- dur
-
-6- sola_donulmez
-
-7- saga_donulmez
-
-8- park_etmek_yasaktir
-
-9- engelli_park_yeri
-
-10- tasit_trafigine_kapali_yol
-
-11- azami_hiz_sinirlamasi_20
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 1 | İleri Ve Sağa Mecburi Yön | 50 | 3, 4 |
+| 12 | Sola Dönülmez | 92 | 3, 5, 6 |
+| 14 | İleri Ve Sola Mecburi Yön | 83 | 3, 4, 5 |
+| 21 | Sağa Dönülmez | 93 | 2, 5, 7 |
+| 25 | Park Etmek Yasaktır | 63 | 6, 7, 8 |
+| 30 | Girişi Olmayan Yol | 144 | 0, 1, 8 |
+| 40 | Dur | 124 | 0, 5, 7 |
+| 44 | Taşıt Trafiğine Kapalı Yol | 6 | 10 |
+| 56 | Park Yeri | 1 | - |
+| 57 | Durak | 58 | 2 |
+| 59 | Azami Hız Sınırlaması 20 | 24 | 1, 8, 11 |
+| 60 | Azami Hız Sınırlaması 30 | 85 | 1, 9 |
+| 83 | Engelli Park Yeri | 12 | 9 |
+| 132 | Yaya Bölgesi | 5 | 9 |

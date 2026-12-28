@@ -1,35 +1,22 @@
-# DATASET
+# SamRobotik
 
-* Dataset tek parça halindedir.
-* Datasetin formatı YOLO için txt formatındadır.
-* Sınıf isimleri belirtilmiştir.
+524 görüntü, 551 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-500 etiketli görüntü bulunmaktadır.
+## Sınıflar
 
-
-
-### YOLO Class Names
-
-0 - Dur
-
-1 - Durak
-
-2 - Girilmez
-
-3 - Kirmizi
-
-4 - Otuz
-
-5 - Park
-
-6 - Park_Yasak
-
-7 - Sag_Yasak
-
-8 - Sari
-
-9 - Sol_Yasak
-
-10 - Yesil
-
-11 - Yirmi
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 12 | Sola Dönülmez | 58 | 9 |
+| 21 | Sağa Dönülmez | 50 | 7 |
+| 25 | Park Etmek Yasaktır | 44 | 6 |
+| 30 | Girişi Olmayan Yol | 44 | 2 |
+| 40 | Dur | 46 | 0 |
+| 56 | Park Yeri | 39 | 5 |
+| 57 | Durak | 40 | 1 |
+| 59 | Azami Hız Sınırlaması 20 | 21 | 11 |
+| 60 | Azami Hız Sınırlaması 30 | 48 | 4 |
+| 67 | Yeşil Işık | 73 | 10 |
+| 68 | Kırmızı Işık | 48 | 3 |
+| 69 | Sarı Işık | 29 | 8 |
+| 74 | Duraklamak ve Park Etmek Yasaktır | 10 | - |
+| 123 | Taksi Park Yeri | 1 | - |

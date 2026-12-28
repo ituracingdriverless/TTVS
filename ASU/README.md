@@ -1,24 +1,32 @@
-0-anayol
-1-hiz_siniri_90
-2-hiz_siniri_70
-3-hiz_siniri_50
-4-hiz_siniri_30
-5-hiz_siniri_80
-6-sola_tehlikeli_devamli_virajlar
-7-kaygan_yol
-8-anayol_tali_yol_kavsagi
-9-saga_tehlikeli_devamli_virajlar
-10-yesil_trafik_isigi
-11-kasisli_yol
-12-okul_gecidi
-13-u_donusu_yasak
-14-saga_tehlikeli_viraj
-15-saga_donulmez
-16-sola_donulmez
-17-yaya_gecidi_kirmizi
-18-yaya_gecidi_mavi
-19-isikli_isaret_cihazı
-20-kirmizi_trafik_isigi
-22-dur
-23-ileri_ve_sola_mecburi_yon
-24-ileri_ve_saga_mecburi_yon
+# ASU
+
+500 görüntü, 758 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
+
+## Sınıflar
+
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 0 | Kasisli Yol | 25 | 11 |
+| 1 | İleri Ve Sağa Mecburi Yön | 10 | 24 |
+| 5 | Yaya Geçidi (Mavi, B-14a) | 133 | 18 |
+| 6 | U Dönüşü Yapılmaz | 7 | 13 |
+| 9 | Ana Yol Tali Yol Kavşağı (T-22) | 23 | 8 |
+| 11 | Yaya Geçidi (Üçgen, T-11) | 60 | 17 |
+| 12 | Sola Dönülmez | 6 | 16 |
+| 13 | Okul Geçidi (Üçgen, T-12) | 7 | 12 |
+| 14 | İleri Ve Sola Mecburi Yön | 5 | 23 |
+| 17 | Sağa Tehlikeli Viraj | 4 | 14 |
+| 21 | Sağa Dönülmez | 10 | 15 |
+| 26 | Işıklı İşaret Cihazı | 26 | 19 |
+| 35 | Ana Yol | 12 | 0 |
+| 40 | Dur | 175 | 22 |
+| 42 | Kaygan Yol | 3 | 7 |
+| 60 | Azami Hız Sınırlaması 30 | 34 | 4 |
+| 62 | Azami Hız Sınırlaması 50 | 42 | 3 |
+| 64 | Azami Hız Sınırlaması 70 | 9 | 2 |
+| 67 | Yeşil Işık | 72 | 10 |
+| 68 | Kırmızı Işık | 63 | 20 |
+| 91 | Sola Tehlikeli Devamlı Virajlar | 5 | 6 |
+| 94 | Azami Hız Sınırlaması 80 | 14 | 5 |
+| 96 | Azami Hız Sınırlaması 90 | 10 | 1 |
+| 98 | Sağa Tehlikeli Devamlı Virajlar | 3 | 9 |

@@ -1,28 +1,18 @@
-# DATASET
+# emreekiz
 
-*Dataset yolo formatındadır.
-*Sınıf isimleri aşağıda belirtilmiştir.
+501 görüntü, 579 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-501 görüntü bulunmaktadır.
+## Sınıflar
 
-### YOLO Sınıf İsimleri
-
-0- girilmez
-
-1- ileri_sag
-
-2- ileri_sol
-
-3- park_edilmez
-
-4- durak
-
-5- 20km
-
-6- 30km
-
-7- sag_donulmez
-
-8- sol_donulmez
-
-9- dur
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 1 | İleri Ve Sağa Mecburi Yön | 66 | 1 |
+| 12 | Sola Dönülmez | 55 | 8 |
+| 14 | İleri Ve Sola Mecburi Yön | 161 | 2 |
+| 21 | Sağa Dönülmez | 46 | 7 |
+| 25 | Park Etmek Yasaktır | 119 | 3 |
+| 30 | Girişi Olmayan Yol | 57 | 0 |
+| 40 | Dur | 32 | 9 |
+| 57 | Durak | 14 | 4 |
+| 59 | Azami Hız Sınırlaması 20 | 8 | 5 |
+| 60 | Azami Hız Sınırlaması 30 | 21 | 6 |

@@ -1,53 +1,14 @@
-Etiketler YOLO Formatına uygun olarak hazırlanmıştır. İndislere karşılık gelen sınıflar şu şekildedir:
+# HUNKAR
 
-0: 'dur',
+570 görüntü, 599 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-1: 'durak',
+## Sınıflar
 
-2: 'sagadonulmez',
-
-3: 'soladonulmez',
-
-4: 'girisyok',
-
-5: 'parkyasak',
-
-6: 'park',
-
-7: 'trafikisigi',
-
-8: 'ileridensag',
-
-9: 'ileridensol',
-
-10: 'sagveileri',
-
-11: 'solveileri',
-
-12: '20',
-
-13: '30',
-
-14: 'sag',
-
-15: 'sol',
-
-16: 'dönelKavşak',
-
-17: 'yayaGeçidi',
-
-18: 'ileri',
-
-19: 'engelliPark',
-
-20: 'tunel',
-
-21: 'sagdanGidiniz',
-
-22: 'soldanGidiniz',
-
-23: 'seritDüzenlemeSol',
-
-24: 'seritDüzenlemesag',
-
-25: 'ikiYonlu'
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 18 | Sağdan Gidiniz | 181 | 16, 21 |
+| 25 | Park Etmek Yasaktır | 1 | 5 |
+| 41 | İleri Mecburi Yön | 10 | 16 |
+| 56 | Park Yeri | 203 | 6, 9, 19 |
+| 57 | Durak | 183 | 1, 16 |
+| 110 | Tünel | 21 | 20 |

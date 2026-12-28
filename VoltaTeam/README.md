@@ -1,20 +1,31 @@
-## VoltaCar Trafik Levhaları Veriseti
+# VoltaTeam (VoltaCar)
 
-Yolo formatındaki etiklerimize `labels` klasöründen erişilebilirsiniz.Etiketler ve numaraları şu şekildedir:
+593 görüntü, 1103 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-0. sola_donulmez
-1. sadece_saga
-2. hiz_30
-3.  dur
-4. trafik_lambasi
-5. girilmez
-6. durak
-7. duz_veya_sola
-8. engelli_park
-9. hiz_50
-10. park_yasak
-11. yaya_gecidi
-12. donel_kavsak
-13. hiz_20
-14. saga_donulmez
-15. duz_veya_saga
+## Sınıflar
+
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 1 | İleri Ve Sağa Mecburi Yön | 93 | 15 |
+| 2 | Okul Geçidi (Mavi, B-14b) | 16 | - |
+| 5 | Yaya Geçidi (Mavi, B-14a) | 422 | 11 |
+| 11 | Yaya Geçidi (Üçgen, T-11) | 20 | - |
+| 12 | Sola Dönülmez | 24 | 0 |
+| 13 | Okul Geçidi (Üçgen, T-12) | 1 | - |
+| 14 | İleri Ve Sola Mecburi Yön | 95 | 7 |
+| 17 | Sağa Tehlikeli Viraj | 4 | - |
+| 18 | Sağdan Gidiniz | 4 | 1 |
+| 21 | Sağa Dönülmez | 7 | 14 |
+| 25 | Park Etmek Yasaktır | 34 | 10 |
+| 26 | Işıklı İşaret Cihazı | 42 | 4 |
+| 27 | Ada Etrafında Dönünüz | 106 | 12 |
+| 30 | Girişi Olmayan Yol | 20 | 5 |
+| 40 | Dur | 82 | 3 |
+| 43 | Sağa Mecburi Yön | 1 | - |
+| 57 | Durak | 10 | 6 |
+| 59 | Azami Hız Sınırlaması 20 | 9 | 13 |
+| 60 | Azami Hız Sınırlaması 30 | 31 | 2 |
+| 62 | Azami Hız Sınırlaması 50 | 27 | 9 |
+| 74 | Duraklamak ve Park Etmek Yasaktır | 39 | 10 |
+| 79 | Dönel Kavşak (Üçgen, T-24) | 6 | - |
+| 83 | Engelli Park Yeri | 10 | 8 |

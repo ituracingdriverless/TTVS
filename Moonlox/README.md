@@ -1,31 +1,30 @@
-## Moonlox Trafik Levha ve Trafik Işığı Veriseti
+# Moonlox
 
-YOLO için uygun formattaki etiketler 'labels' klasörü içerisindedir. 
+500 görüntü, 651 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-### Etiketler:
+## Sınıflar
 
-0. yaya_gecidi_T11 32
-1. kasisli_yol 38
-2. ana_yol_tali_yol_kavsagi_T22b 13
-3. yaya_gecidi_B14a 147
-4. ileri_ve_sol_mecburi 124
-5. duraklamak_ve_park_etmek_yasaktir 8
-6. sagdan_gidiniz 10
-7. park_etmek_yasaktir 23
-8. okul_gecidi_T12 12
-9. 30_azami_hiz 20 
-10. okul_gecidi_B14b 16
-11. saga_tehlikeli_viraj 8
-12. yol_ver 31
-13. ileri_ve_saga_mecburi_yon 21
-14. u_donusu_yapilmaz 42
-15. isikli_isaret_cihazi 23
-16. sagdan_ana_yola_giris 11
-17. sola_donulmez 16 
-18. gizli_buzlanma 12
-19. sesli_ikaz_cihazlarinin_kullanimi_yasak 2
-20. girisi_olmayan_yol 36
-21. saga_donulmez 6
-
-Olmak üzere 500 görüntü ve 651 etiket içerir.
-
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 0 | Kasisli Yol | 38 | 1 |
+| 1 | İleri Ve Sağa Mecburi Yön | 21 | 13 |
+| 2 | Okul Geçidi (Mavi, B-14b) | 16 | 10 |
+| 5 | Yaya Geçidi (Mavi, B-14a) | 147 | 3 |
+| 6 | U Dönüşü Yapılmaz | 42 | 14 |
+| 9 | Ana Yol Tali Yol Kavşağı (T-22) | 13 | 2 |
+| 11 | Yaya Geçidi (Üçgen, T-11) | 32 | 0 |
+| 12 | Sola Dönülmez | 16 | 17 |
+| 13 | Okul Geçidi (Üçgen, T-12) | 12 | 8 |
+| 14 | İleri Ve Sola Mecburi Yön | 124 | 4 |
+| 15 | Gizli Buzlanma | 12 | 18 |
+| 17 | Sağa Tehlikeli Viraj | 8 | 11 |
+| 18 | Sağdan Gidiniz | 10 | 6 |
+| 21 | Sağa Dönülmez | 6 | 21 |
+| 25 | Park Etmek Yasaktır | 23 | 7 |
+| 26 | Işıklı İşaret Cihazı | 23 | 15 |
+| 30 | Girişi Olmayan Yol | 36 | 20 |
+| 34 | Yol Ver | 31 | 12 |
+| 60 | Azami Hız Sınırlaması 30 | 20 | 9 |
+| 72 | Sağdan Ana Yola Giriş | 11 | 16 |
+| 74 | Duraklamak ve Park Etmek Yasaktır | 8 | 5 |
+| 116 | Sesli İkaz Cihazlarının Kullanımı Yasaktır | 2 | 19 |

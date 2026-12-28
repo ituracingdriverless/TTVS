@@ -3,7 +3,7 @@
 <sub> <i> Veri seti paylaştıkça çoğalır! </i></sub>
 
 ![Katılımcı 73](https://img.shields.io/badge/Katılımcı-73-green.svg)
-![Görüntü 60578](https://img.shields.io/badge/Görüntü-60578-blue.svg)
+![Görüntü 60575](https://img.shields.io/badge/Görüntü-60575-blue.svg)
 
 #### Veri seti kullanıma tekrar açılmıştır!!
 
@@ -28,7 +28,8 @@ Merak etmeyin, levha satın almanıza gerek yok. Google Haritalar üzerinden tü
     ```
 1. Etiketleri YOLO biçiminde `labels` klasörüne koyun. Her satır bir kutu: `sınıf x_merkez y_merkez genişlik yükseklik`. Koordinatlar 0 ile 1 arasında olmalı.
 1. Etiket ve görüntü aynı adı taşımalı: `goruntu1.jpg` için `goruntu1.txt`.
-1. `README.md` içine kullandığınız sınıf numaralarını ve isimlerini yazın. Örnek olarak [ITU-RacingDriverless](ITU-RacingDriverless/README.md) klasörüne bakabilirsiniz.
+1. Sınıf numaralarını [siniflar.yaml](siniflar.yaml) dosyasından alın. Levhanız listede yoksa listenin sonuna ekleyin.
+1. `README.md` içine takımınızı ve görüntüleri nerede çektiğinizi kısaca yazın.
 1. Pull request açın. Etiketler otomatik kontrol edilir, hata çıkarsa düzeltip aynı branch'e göndermeniz yeterli.
 
 Görüntüleri ve zip dosyalarını depoya koymayın, onlar Drive'da duruyor.
@@ -42,7 +43,9 @@ Daha önce PR yapmamış iseniz lütfen [tıklayın](https://youtu.be/N_qEmSRsFl
 
 ## Katılımcılar
 
-Sınıf numaraları takıma göre değişiyor, her takımın listesi kendi klasöründeki README'de. Klasör düzeni değişmeden önceki hali [v1](https://github.com/ituracingdriverless/TTVS/tree/v1) etiketinde.
+Bütün takımlar [siniflar.yaml](siniflar.yaml) dosyasındaki ortak sınıf numaralarını kullanıyor. Eski numaralar ve eski klasör düzeni [v1](https://github.com/ituracingdriverless/TTVS/tree/v1) etiketinde.
+
+Görüntüleri Drive'dan indirdikten sonra eğitime hazır tek klasör için: `python araclar/birlestir.py <görüntüler> <çıktı>`
 
 
 | Katılımcı | Görüntü | Etiket |
@@ -70,7 +73,7 @@ Sınıf numaraları takıma göre değişiyor, her takımın listesi kendi klas�
 | [DTSIS](DTSIS) | 564 | 673 |
 | [Duscart Dumlupınar](DUSCART) | 842 | 992 |
 | [Dukate](Dukate) | 502 | 502 |
-| [ETOTEK ErciyesOtonom](ETOTEK%20ErciyesOtonom) | 3802 | 3784 |
+| [ETOTEK ErciyesOtonom](ETOTEK%20ErciyesOtonom) | 3801 | 3783 |
 | [EVA Otonom](EVA-Otonom) | 846 | 1410 |
 | [Fesleğen](Feslegen) | 499 | 533 |
 | [GMOAT](GMOAT) | 503 | 693 |
@@ -78,7 +81,7 @@ Sınıf numaraları takıma göre değişiyor, her takımın listesi kendi klas�
 | [GobeklitepeOSAT](GobeklitepeOSAT) | 550 | 744 |
 | [GumusArge](GumusArge) | 503 | 646 |
 | [HK Tech](HK-Tech) | 1134 | 2246 |
-| [HUMA](HUMA) | 738 | 921 |
+| [HUMA](HUMA) | 737 | 920 |
 | [HUNKAR](HUNKAR) | 570 | 599 |
 | [ISA REVO](ISA_REVO) | 500 | 521 |
 | [ITU GAE](ITU-GAE) | 600 | 954 |
@@ -93,7 +96,7 @@ Sınıf numaraları takıma göre değişiyor, her takımın listesi kendi klas�
 | [Mostra](Mostra) | 1308 | 1600 |
 | [Noodles](Noodles) | 504 | 692 |
 | [Nova Drive](Nova%20Drive) | 507 | 520 |
-| [ODTU TEK](ODTU_TEK) | 504 | 914 |
+| [ODTU TEK](ODTU_TEK) | 503 | 914 |
 | [Parabol](Parabol) | 511 | 964 |
 | [Raclab Sigun](RACLAB-Sigun) | 503 | 716 |
 | [ROTA Akdeniz](ROTA_Akdeniz) | 500 | 501 |
@@ -120,7 +123,7 @@ Sınıf numaraları takıma göre değişiyor, her takımın listesi kendi klas�
 | [SavHascelik](savhascelik) | 502 | 1668 |
 | [İLTELİS](%C4%B0LTEL%C4%B0S) | 1811 | 2554 |
 | [İYTE BoldPilot](%C4%B0YTE_BoldPilot) | 500 | 500 |
-| **Toplam** | **60578** | **85453** |
+| **Toplam** | **60575** | **85451** |
 
 
 ![ITU Racing Driverless](https://avatars0.githubusercontent.com/u/60224556?s=200&v=4 "ITU Racing Driverless")

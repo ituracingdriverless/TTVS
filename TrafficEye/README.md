@@ -1,70 +1,55 @@
-# Trafik Levhası Veri Seti
+# TrafficEye
 
-## 📊 İstatistikler
+506 görüntü, 1210 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-- **Toplam Görsel:** 506
-- **Toplam Annotation:** 1210
-- **Sınıf Sayısı:** 54 (istenen + ek)
+## Sınıflar
 
-### Split Dağılımı:
-
-- **Train:** 506 görsel, 1210 annotation
-
-## 🏷️ Sınıflar
-
-| ID | Sınıf | Adet | Durum |
-|----|-------|------|-------|
-| 1 | b-14a | 123 | ★ İstenen |
-| 2 | b-14b | 4 | + Ek |
-| 3 | b-16a | 1 | + Ek |
-| 4 | b-16b | 1 | + Ek |
-| 8 | b-1b | 6 | + Ek |
-| 9 | b-22 | 6 | ★ İstenen |
-| 10 | b-2b | 1 | + Ek |
-| 14 | b-49a | 16 | ★ İstenen |
-| 17 | b-52a | 14 | ★ İstenen |
-| 18 | b-53a | 1 | + Ek |
-| 22 | b-61a | 1 | + Ek |
-| 25 | p-1 | 55 | ★ İstenen |
-| 26 | p-2 | 16 | + Ek |
-| 27 | p-3a | 6 | ★ İstenen |
-| 28 | t-11 | 8 | + Ek |
-| 29 | t-12 | 2 | + Ek |
-| 33 | t-16 | 49 | ★ İstenen |
-| 34 | t-19 | 1 | + Ek |
-| 35 | t-1a | 1 | + Ek |
-| 37 | t-20 | 3 | + Ek |
-| 38 | t-22a | 1 | + Ek |
-| 41 | t-23a | 3 | + Ek |
-| 43 | t-24 | 1 | + Ek |
-| 44 | t-2a | 1 | + Ek |
-| 49 | t-33a | 20 | + Ek |
-| 50 | t-33b | 1 | + Ek |
-| 51 | t-33c | 1 | + Ek |
-| 52 | t-33f | 6 | + Ek |
-| 53 | t-34a | 17 | + Ek |
-| 54 | t-34b | 76 | + Ek |
-| 55 | t-35 | 67 | + Ek |
-| 62 | t-7 | 11 | + Ek |
-| 63 | t-8 | 2 | + Ek |
-| 64 | tt-1 | 46 | + Ek |
-| 66 | tt-2 | 75 | ★ İstenen |
-| 67 | tt-21 | 1 | + Ek |
-| 68 | tt-26a | 70 | ★ İstenen |
-| 69 | tt-26b | 77 | ★ İstenen |
-| 70 | tt-26c | 12 | + Ek |
-| 71 | tt-27 | 1 | + Ek |
-| 72 | tt-29a | 50 | + Ek |
-| 74 | tt-34a | 1 | + Ek |
-| 75 | tt-35a | 25 | ★ İstenen |
-| 76 | tt-35b | 7 | ★ İstenen |
-| 77 | tt-35c | 16 | ★ İstenen |
-| 78 | tt-35d | 38 | ★ İstenen |
-| 79 | tt-35e | 40 | ★ İstenen |
-| 80 | tt-35f | 4 | + Ek |
-| 81 | tt-35g | 3 | ★ İstenen |
-| 82 | tt-36a | 89 | ★ İstenen |
-| 83 | tt-36b | 18 | ★ İstenen |
-| 85 | tt-37 | 38 | ★ İstenen |
-| 88 | tt-39b | 1 | + Ek |
-| 89 | tt-4 | 76 | ★ İstenen |
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 0 | Kasisli Yol | 11 | 62 |
+| 1 | İleri Ve Sağa Mecburi Yön | 38 | 78 |
+| 2 | Okul Geçidi (Mavi, B-14b) | 4 | 2 |
+| 5 | Yaya Geçidi (Mavi, B-14a) | 123 | 1 |
+| 6 | U Dönüşü Yapılmaz | 12 | 70 |
+| 9 | Ana Yol Tali Yol Kavşağı (T-22) | 1 | 38 |
+| 11 | Yaya Geçidi (Üçgen, T-11) | 8 | 28 |
+| 12 | Sola Dönülmez | 77 | 69 |
+| 13 | Okul Geçidi (Üçgen, T-12) | 2 | 29 |
+| 14 | İleri Ve Sola Mecburi Yön | 40 | 79 |
+| 17 | Sağa Tehlikeli Viraj | 1 | 35 |
+| 18 | Sağdan Gidiniz | 89 | 82 |
+| 19 | Gabari (Yükseklik Sınırı) | 1 | 67 |
+| 20 | Tek Yönlü Yol | 2 | 3, 4 |
+| 21 | Sağa Dönülmez | 70 | 68 |
+| 23 | Yön Levhası | 6 | 8 |
+| 25 | Park Etmek Yasaktır | 55 | 25 |
+| 26 | Işıklı İşaret Cihazı | 49 | 33 |
+| 27 | Ada Etrafında Dönünüz | 38 | 85 |
+| 29 | İleri Çıkmaz Yol | 1 | 10 |
+| 30 | Girişi Olmayan Yol | 76 | 89 |
+| 34 | Yol Ver | 46 | 64 |
+| 37 | Öndeki Taşıtı Geçmek Yasaktır | 1 | 71 |
+| 38 | Dikkat | 3 | 37 |
+| 40 | Dur | 75 | 66 |
+| 41 | İleri Mecburi Yön | 16 | 77 |
+| 42 | Kaygan Yol | 2 | 63 |
+| 43 | Sağa Mecburi Yön | 25 | 75 |
+| 48 | Geçme Yasağı Sonu | 1 | 74 |
+| 53 | Soldan Gidiniz | 18 | 83 |
+| 54 | Tehlikeli Viraj Yön Levhası | 22 | 49, 50, 51 |
+| 56 | Park Yeri | 6 | 27 |
+| 57 | Durak | 6 | 9 |
+| 71 | İleriden Sağa Mecburi Yön | 3 | 81 |
+| 72 | Sağdan Ana Yola Giriş | 3 | 41 |
+| 74 | Duraklamak ve Park Etmek Yasaktır | 16 | 26 |
+| 75 | Sola Mecburi Yön | 7 | 76 |
+| 76 | Dönüş Adası Ek Levhası | 67 | 55 |
+| 77 | Refüj Başı Ek Levhası | 93 | 53, 54 |
+| 79 | Dönel Kavşak (Üçgen, T-24) | 1 | 43 |
+| 81 | Sağa ve Sola Mecburi Yön | 4 | 80 |
+| 87 | Onarım Yaklaşım Levhası | 6 | 52 |
+| 98 | Sağa Tehlikeli Devamlı Virajlar | 1 | 44 |
+| 108 | İki Yönlü Yol | 1 | 34 |
+| 110 | Tünel | 16 | 14 |
+| 133 | Azami Hız Sınırlaması (Değeri Bilinmiyor) | 50 | 72 |
+| 138 | Diğer Levha | 17 | 17, 18, 22, 88 |

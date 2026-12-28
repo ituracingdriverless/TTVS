@@ -16,6 +16,7 @@ YASAK = {".jpg", ".jpeg", ".png", ".bmp", ".webp", ".heic", ".zip", ".rar", ".7z
 GEREKSIZ = {".ds_store", "desktop.ini", "thumbs.db"}
 SINIF_LISTESI = {"classes.txt", "predefined_classes.txt", "obj.names"}
 ORTAK = {".github", "araclar"}  # takım klasörü olmayanlar
+LISTE = "siniflar.yaml"
 ETIKET = re.compile(r"[^/]+/([^/]+/)?labels/[^/]+\.txt")
 ROBOFLOW = re.compile(r"\.rf\.[0-9a-zA-Z]{16,}\.txt$")
 
@@ -45,12 +46,22 @@ def oku(commit, yollar):
     return sonuc
 
 
-def satir_hatasi(satir):
+def sinif_listesi(commit):
+    metin = oku(commit, [LISTE])[LISTE].decode("utf-8")
+    return {int(no): ad.strip() for no, ad in re.findall(r"^\s+(\d+):\s*(.+)$", metin, re.M)}
+
+
+def satir_hatasi(satir, siniflar):
     q = satir.split()
     if len(q) != 5:
         return f"Satırda 5 değer olmalı, {len(q)} tane var: sınıf x y genişlik yükseklik"
     if not re.fullmatch(r"\d+", q[0]):
         return f"Sınıf numarası 0 ya da daha büyük bir tam sayı olmalı: {q[0]}"
+    ad = siniflar.get(int(q[0]))
+    if ad is None:
+        return f"{q[0]} numaralı sınıf {LISTE} dosyasında yok"
+    if ad.startswith("Kullanılmıyor"):
+        return f"{q[0]} numaralı sınıf artık kullanılmıyor: {ad}"
     try:
         x, y, w, h = map(float, q[1:])
     except ValueError:
@@ -79,7 +90,7 @@ def kontrol(taban, yeni):
             hatalar.append((yol, 0, "Bu dosya repoda durmamalı"))
         elif "/" in yol and yol.split("/")[0] not in ORTAK:
             if ad.lower() in SINIF_LISTESI:
-                hatalar.append((yol, 0, "Sınıf listesi README.md içinde olmalı, bu dosyayı silin"))
+                hatalar.append((yol, 0, f"Sınıf listesi {LISTE} dosyasında, bu dosyayı silin"))
                 continue
             takimlar[yol.split("/")[0]].append(yol)
             if uzanti == ".txt" and not ETIKET.fullmatch(yol):
@@ -89,6 +100,7 @@ def kontrol(taban, yeni):
 
     etiketler = [y for d in takimlar.values() for y in d if ETIKET.fullmatch(y)]
     icerik = oku(yeni, etiketler)
+    ortak_liste = sinif_listesi(yeni)
     siniflar, kutu, bos = collections.defaultdict(set), collections.Counter(), collections.defaultdict(list)
     for yol in etiketler:
         takim = yol.split("/")[0]
@@ -101,7 +113,7 @@ def kontrol(taban, yeni):
         for no, satir in enumerate(satirlar, 1):
             if not satir.strip():
                 continue
-            hata = satir_hatasi(satir)
+            hata = satir_hatasi(satir, ortak_liste)
             if not hata and tuple(satir.split()) in gorulen:
                 hata = "Aynı kutu iki kere yazılmış"
             gorulen.add(tuple(satir.split()))
@@ -124,13 +136,7 @@ def kontrol(taban, yeni):
             hatalar.append((takim, 0, f"En az {EN_AZ} etiketli görüntü lazım, {sayi} tane var"))
         beniokur = f"{takim}/README.md"
         if beniokur not in hepsi:
-            hatalar.append((beniokur, 0, "README.md yok, sınıf numaralarını ve isimlerini yazın"))
-        else:
-            metin = oku(yeni, [beniokur])[beniokur].decode("utf-8", "replace")
-            yazan = {int(n) for n in re.findall(r"^[\s|*#-]*(\d+)\b", metin, re.M)}
-            eksik = sorted(siniflar[takim] - yazan)
-            if eksik:
-                uyarilar.append((beniokur, 0, "Bu sınıf numaralarının ismi yazmıyor: " + ", ".join(map(str, eksik))))
+            hatalar.append((beniokur, 0, "README.md yok, takımınızı ve görüntüleri nerede çektiğinizi kısaca yazın"))
         ozet.append((takim, sayi, kutu[takim], len(siniflar[takim])))
     return hatalar, uyarilar, ozet
 
