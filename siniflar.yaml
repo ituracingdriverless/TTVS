@@ -1,0 +1,142 @@
+# TTVS ortak sınıf listesi. Bütün takımların etiketleri bu numaraları kullanır.
+# Yeni levhaları listenin sonuna ekleyin, var olan numaraları değiştirmeyin.
+names:
+  0: Kasisli Yol
+  1: İleri Ve Sağa Mecburi Yön
+  2: Okul Geçidi (Mavi, B-14b)
+  3: Kullanılmıyor (9 ile aynı)
+  4: Sola Tehlikeli Viraj
+  5: Yaya Geçidi (Mavi, B-14a)
+  6: U Dönüşü Yapılmaz
+  7: Hastane
+  8: Akaryakıt İstasyonu
+  9: Ana Yol Tali Yol Kavşağı (T-22)
+  10: Kullanılmıyor (9 ile aynı)
+  11: Yaya Geçidi (Üçgen, T-11)
+  12: Sola Dönülmez
+  13: Okul Geçidi (Üçgen, T-12)
+  14: İleri Ve Sola Mecburi Yön
+  15: Gizli Buzlanma
+  16: Kullanılmıyor (9 ile aynı)
+  17: Sağa Tehlikeli Viraj
+  18: Sağdan Gidiniz
+  19: Gabari (Yükseklik Sınırı)
+  20: Tek Yönlü Yol
+  21: Sağa Dönülmez
+  22: Kullanılmıyor (9 ile aynı)
+  23: Yön Levhası
+  24: Kullanılmıyor (9 ile aynı)
+  25: Park Etmek Yasaktır
+  26: Işıklı İşaret Cihazı
+  27: Ada Etrafında Dönünüz
+  28: Kullanılmıyor (9 ile aynı)
+  29: İleri Çıkmaz Yol
+  30: Girişi Olmayan Yol
+  31: Kullanılmıyor (9 ile aynı)
+  32: Sağdan Daralan Kaplama
+  33: Kullanılmıyor (9 ile aynı)
+  34: Yol Ver
+  35: Ana Yol
+  36: Yük Taşıtlarının Öndeki Taşıtı Geçmesi Yasaktır
+  37: Öndeki Taşıtı Geçmek Yasaktır
+  38: Dikkat
+  39: Yolda Çalışma
+  40: Dur
+  41: İleri Mecburi Yön
+  42: Kaygan Yol
+  43: Sağa Mecburi Yön
+  44: Taşıt Trafiğine Kapalı Yol
+  45: Trafik Lambası (Rengi Belirtilmemiş)
+  46: Kamyonlar için Geçme Yasağı Sonu
+  47: Kamyon Giremez
+  48: Geçme Yasağı Sonu
+  49: Bisiklet Geçebilir
+  50: Kullanılmıyor (29 ile aynı)
+  51: İki Taraftan Daralan Kaplama
+  52: Sınırlama Sonu
+  53: Soldan Gidiniz
+  54: Tehlikeli Viraj Yön Levhası
+  55: Vahşi Hayvanlar Geçebilir
+  56: Park Yeri
+  57: Durak
+  58: Azami Hız Sınırlaması 10
+  59: Azami Hız Sınırlaması 20
+  60: Azami Hız Sınırlaması 30
+  61: Azami Hız Sınırlaması 40
+  62: Azami Hız Sınırlaması 50
+  63: Azami Hız Sınırlaması 60
+  64: Azami Hız Sınırlaması 70
+  65: Azami Hız Sınırlaması 82
+  66: Hız Sınırlaması Sonu 20
+  67: Yeşil Işık
+  68: Kırmızı Işık
+  69: Sarı Işık
+  70: İleriden Sola Mecburi Yön
+  71: İleriden Sağa Mecburi Yön
+  72: Sağdan Ana Yola Giriş
+  73: Her İki Yandan Gidiniz
+  74: Duraklamak ve Park Etmek Yasaktır
+  75: Sola Mecburi Yön
+  76: Dönüş Adası Ek Levhası
+  77: Refüj Başı Ek Levhası
+  78: Kullanılmıyor (77 ile aynı)
+  79: Dönel Kavşak (Üçgen, T-24)
+  80: Yaya Üst Geçidi
+  81: Sağa ve Sola Mecburi Yön
+  82: Mecburi Bisiklet Yolu
+  83: Engelli Park Yeri
+  84: Elektronik Denetleme Sistemi
+  85: Azami Hız Sınırlaması 120
+  86: Mecburi Asgari Hız 40
+  87: Onarım Yaklaşım Levhası
+  88: Kontrolsüz Kavşak
+  89: Mecburi Bisiklet Yolu Sonu
+  90: U Dönüşü Levhası
+  91: Sola Tehlikeli Devamlı Virajlar
+  92: Bütün Yasaklama Ve Kısıtlamaların Sonu
+  93: Hız Sınırlaması Sonu 80
+  94: Azami Hız Sınırlaması 80
+  95: Azami Hız Sınırlaması 100
+  96: Azami Hız Sınırlaması 90
+  97: Kullanılmıyor (38 ile aynı)
+  98: Sağa Tehlikeli Devamlı Virajlar
+  99: Gevşek Şev
+  100: Kullanılmıyor (19 ile aynı)
+  101: Gevşek Malzemeli Zemin
+  102: Ehli Hayvan Geçebilir
+  103: Tehlikeli Eğim (İniş)
+  104: Tehlikeli Eğim (Çıkış)
+  105: Soldan Daralan Kaplama
+  106: Kullanılmıyor (32 ile aynı)
+  107: Kullanılmıyor (51 ile aynı)
+  108: İki Yönlü Yol
+  109: Düşük Banket
+  110: Tünel
+  111: Bisiklet Giremez
+  112: Motosiklet Giremez
+  113: Motorlu Taşıt Giremez
+  114: Otobüs Giremez
+  115: Treyler Giremez
+  116: Sesli İkaz Cihazlarının Kullanımı Yasaktır
+  117: Zincir Takmak Mecburidir
+  118: Yaya Alt Geçidi
+  119: Köprü Başı Levhası
+  120: Şerit Düzenleme Levhası
+  121: Soldan Ana Yola Giriş
+  122: Ana Yol Sonu
+  123: Taksi Park Yeri
+  124: Kırmızı Işık (Yaya)
+  125: Yeşil Işık (Yaya)
+  126: Yaya Geçidi Çizgisi
+  127: Metro
+  128: Jandarma
+  129: Eczane
+  130: Önceliği Olan Yön
+  131: Tramvay Hattı ile Oluşan Kavşak
+  132: Yaya Bölgesi
+  133: Azami Hız Sınırlaması (Değeri Bilinmiyor)
+  134: Araç Türüne Göre Hız Sınırı
+  135: Omega Direk
+  136: Sac Levha
+  137: Delinatör
+  138: Diğer Levha
