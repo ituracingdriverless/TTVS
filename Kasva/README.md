@@ -1,33 +1,29 @@
-# Diriliş ve Medeniyet-KASVA Trafik İşaretleri Veri Seti
+# Diriliş ve Medeniyet - KASVA
 
-Verisetimiz simülasyon(sentetik) veri ve gerçek hayat verisi olmak üzere iki ayrı parçadan oluşmaktadır. Verisetimiz YOLO formatında hazırlanmıştır.
+543 görüntü, 872 etiket. Etiketler YOLO biçiminde, her parça kendi klasöründe.
 
-!:Trafik Lambasi sınıfı kırmızı,yeşil,sarı ışık ayırt etmeksizin etiketlenmiştir.
-!: Simülasyon verisi Carla simülasyon ortamından toplanmıştır ve sadece ilk 9 sınıfı içermektedir.
-!:Her klasörün altında ne kadar görüntü ve etiket içerdiği belirtilmiştir.
+Veri seti iki parça: Carla simülasyonundan alınan görüntüler ve gerçek görüntüler. Trafik ışıkları renk ayırt edilmeden etiketlendi.
 
-TOPLAM GÖRÜNTÜ SAYISI: 543  
-TOPLAM ETİKET SAYISI: 872
+| Klasör | Görüntü | Etiket |
+|---|---:|---:|
+| `gercekdata/labels` | 370 | 540 |
+| `sim/labels` | 173 | 332 |
 
+## Sınıflar
 
-
-Class listesi aşağıdaki gibidir:  
-
-Indeks | Sınıf
------ | -----
-0     | dur (39 adet etiket)
-1     | sag_yasak (108 adet etiket)
-2     | yasak_sol (49 adet etiket)
-3     | durak (86 adet etiket)
-4     | girilmez (107 adet etiket)
-5     | bos_park (60 adet etiket)
-6     | park_yasak (58 adet etiket)
-7     | trafige_kapali (49 adet etiket)
-8     | trafik_lambasi (272 adet etiket)
-9     | ileri_saga_serbest (18 adet etiket)
-10    | tumsek (5 adet etiket)
-11    | dikkat_tehlike (2 adet etiket)
-12    | mecburi_sola_yon (18 adet etiket)
-13    | sola_ileri_serbest (12 adet etiket)
- 
-
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 0 | Kasisli Yol | 4 | 10 |
+| 1 | İleri Ve Sağa Mecburi Yön | 18 | 9 |
+| 12 | Sola Dönülmez | 49 | 2 |
+| 14 | İleri Ve Sola Mecburi Yön | 12 | 13 |
+| 21 | Sağa Dönülmez | 71 | 1 |
+| 25 | Park Etmek Yasaktır | 84 | 6 |
+| 30 | Girişi Olmayan Yol | 107 | 4 |
+| 38 | Dikkat | 3 | 11 |
+| 40 | Dur | 39 | 0 |
+| 44 | Taşıt Trafiğine Kapalı Yol | 49 | 7 |
+| 45 | Trafik Lambası (Rengi Belirtilmemiş) | 272 | 8 |
+| 56 | Park Yeri | 60 | 5 |
+| 57 | Durak | 86 | 3 |
+| 75 | Sola Mecburi Yön | 18 | 12 |

@@ -1,23 +1,23 @@
-# HK-Tech Dataset
+# HK-Tech
 
-- Dataset tek parça halindedir.
-- Datasetin formatı YOLO (V5) için txt formatındadır.
-- Sınıf isimleri aşağıda belirtilmiştir.
-- 1134 etiketli görsel bulunmaktadır.
-- 11 farklı sınıf bulunmaktadır
+1134 görüntü, 2246 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-### YOLO Sınıf İsimleri
+## Sınıflar
 
-| Sınıf Numarası | Sınıf Adı             |
-|----------------|-----------------------|
-| 0              | dur                   |
-| 1              | durak_tabelasi        |
-| 2              | girilmez              |
-| 3              | kirmizi_isik          |
-| 4              | kirmizi_isik_yaya     |
-| 5              | metro                 |
-| 6              | sari_isik             |
-| 7              | yaya_gecidi           |
-| 8              | yaya_gecidi_cizgileri |
-| 9              | yesil_isik            |
-| 10             | yesil_isik_yaya       |
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 2 | Okul Geçidi (Mavi, B-14b) | 18 | - |
+| 5 | Yaya Geçidi (Mavi, B-14a) | 343 | 7 |
+| 11 | Yaya Geçidi (Üçgen, T-11) | 64 | - |
+| 13 | Okul Geçidi (Üçgen, T-12) | 16 | - |
+| 25 | Park Etmek Yasaktır | 1 | - |
+| 30 | Girişi Olmayan Yol | 86 | 2 |
+| 40 | Dur | 37 | 0 |
+| 57 | Durak | 14 | 1 |
+| 67 | Yeşil Işık | 461 | 9 |
+| 68 | Kırmızı Işık | 193 | 3 |
+| 69 | Sarı Işık | 28 | 6 |
+| 124 | Kırmızı Işık (Yaya) | 310 | 4 |
+| 125 | Yeşil Işık (Yaya) | 72 | 10 |
+| 126 | Yaya Geçidi Çizgisi | 587 | 8 |
+| 127 | Metro | 16 | 5 |

@@ -1,53 +1,50 @@
-## Structure
+# Parabol
 
-Each image and label file has the same base filename
+511 görüntü, 964 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-Example:
+## Sınıflar
 
-Parabol/images/0001.jpg
-Parabol/labels/0001.txt
-
-## Annotation Format
-
-YOLO format:
-
-<class_id> <x_center> <y_center> <width> <height>
-
-## Class Mapping
-
-0  -> ana_tali_yol
-1  -> ana_yol_tali_sag
-2  -> ana_yol_tali_sol
-3  -> doner_kavsak
-4  -> dur
-5  -> duraklama_park_yasak
-6  -> engel_isareti
-7  -> girilmez
-8  -> hiz_siniri_20
-9  -> hiz_siniri_30
-10 -> hiz_siniri_50
-11 -> iki_yonlu_trafik_bilgi
-12 -> kasisli_yol
-13 -> mecburi_yol
-14 -> okul_gecidi
-15 -> oncelikli_yol
-16 -> ozel_uyari_paneli
-17 -> park_yasak
-18 -> saga_donus_yasak
-19 -> sagdan_gidiniz
-20 -> sola_donus_yasak
-21 -> soldan_gidiniz
-22 -> sollamak_yasak
-23 -> tehlikeli_viraj_sag
-24 -> tehlikeli_viraj_sol
-25 -> tehlikeli_viraj_uyari
-26 -> tek_yon
-27 -> trafige_kapali
-28 -> trafik_isigi_uyari
-29 -> u_donus_yasak
-30 -> viraj_uyari_sol
-31 -> yaya_gecidi_bilgi
-32 -> yaya_gecidi_uyari
-33 -> yol_ver
-34 -> yolda_calisma
-35 -> yukseklik_siniri_3_00
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 0 | Kasisli Yol | 33 | 12 |
+| 1 | İleri Ve Sağa Mecburi Yön | 5 | 13 |
+| 2 | Okul Geçidi (Mavi, B-14b) | 2 | - |
+| 4 | Sola Tehlikeli Viraj | 1 | 30 |
+| 5 | Yaya Geçidi (Mavi, B-14a) | 113 | 31 |
+| 6 | U Dönüşü Yapılmaz | 19 | 29 |
+| 9 | Ana Yol Tali Yol Kavşağı (T-22) | 11 | 0, 1, 2 |
+| 11 | Yaya Geçidi (Üçgen, T-11) | 38 | 32 |
+| 12 | Sola Dönülmez | 62 | 20 |
+| 13 | Okul Geçidi (Üçgen, T-12) | 7 | 14 |
+| 14 | İleri Ve Sola Mecburi Yön | 4 | 13 |
+| 18 | Sağdan Gidiniz | 64 | 19 |
+| 19 | Gabari (Yükseklik Sınırı) | 1 | 35 |
+| 20 | Tek Yönlü Yol | 34 | 26 |
+| 21 | Sağa Dönülmez | 66 | 18 |
+| 25 | Park Etmek Yasaktır | 30 | 17 |
+| 26 | Işıklı İşaret Cihazı | 16 | 28 |
+| 27 | Ada Etrafında Dönünüz | 5 | 3 |
+| 30 | Girişi Olmayan Yol | 83 | 7 |
+| 34 | Yol Ver | 32 | 33 |
+| 35 | Ana Yol | 4 | 15 |
+| 37 | Öndeki Taşıtı Geçmek Yasaktır | 1 | 22 |
+| 39 | Yolda Çalışma | 7 | 34 |
+| 40 | Dur | 59 | 4 |
+| 41 | İleri Mecburi Yön | 3 | 13 |
+| 43 | Sağa Mecburi Yön | 10 | 13 |
+| 44 | Taşıt Trafiğine Kapalı Yol | 1 | 27 |
+| 53 | Soldan Gidiniz | 11 | 21 |
+| 54 | Tehlikeli Viraj Yön Levhası | 39 | 23, 24 |
+| 59 | Azami Hız Sınırlaması 20 | 11 | 8 |
+| 60 | Azami Hız Sınırlaması 30 | 58 | 9 |
+| 62 | Azami Hız Sınırlaması 50 | 5 | 10 |
+| 72 | Sağdan Ana Yola Giriş | 2 | - |
+| 74 | Duraklamak ve Park Etmek Yasaktır | 22 | 5 |
+| 75 | Sola Mecburi Yön | 4 | 13 |
+| 76 | Dönüş Adası Ek Levhası | 26 | 6 |
+| 77 | Refüj Başı Ek Levhası | 61 | 6 |
+| 81 | Sağa ve Sola Mecburi Yön | 1 | 13 |
+| 91 | Sola Tehlikeli Devamlı Virajlar | 3 | 25 |
+| 98 | Sağa Tehlikeli Devamlı Virajlar | 2 | 25 |
+| 108 | İki Yönlü Yol | 5 | 11 |
+| 138 | Diğer Levha | 3 | 13, 16 |

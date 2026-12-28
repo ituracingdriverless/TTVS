@@ -1,25 +1,18 @@
-# DATASET
+# Acar
 
-* Dataset tek parça halindedir.
-* Datasetin formatı YOLO için txt formatındadır.
-* Sınıf isimleri belirtilmiştir.
+481 görüntü, 616 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-### YOLO Class Names
+## Sınıflar
 
-0 - Red Light
-1 - Green Light
-2 - No Turn Left
-3 - No Turn Right
-4 - 20 km/h Speed
-5 - 30 km/h Speed
-6 - No Park
-7 - No Entry
-8 - Stop
-9 - Station
-10 - Park
-11 - Turn Right
-12 - Turn Left
-13 - Go Straight or Turn Right
-14 - Go Straight or Turn Left
-15 - Closed to Traffic
-16 - Max 20 km/h Speed
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 12 | Sola Dönülmez | 61 | 2 |
+| 21 | Sağa Dönülmez | 12 | 3 |
+| 25 | Park Etmek Yasaktır | 105 | 6 |
+| 30 | Girişi Olmayan Yol | 5 | 7 |
+| 56 | Park Yeri | 6 | 10 |
+| 59 | Azami Hız Sınırlaması 20 | 29 | 4 |
+| 60 | Azami Hız Sınırlaması 30 | 67 | 5 |
+| 67 | Yeşil Işık | 71 | 1 |
+| 68 | Kırmızı Işık | 234 | 0 |
+| 74 | Duraklamak ve Park Etmek Yasaktır | 26 | - |

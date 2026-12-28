@@ -1,5 +1,7 @@
 # GTU
 
+10919 görüntü, 14185 etiket. Etiketler YOLO biçiminde, her parça kendi klasöründe.
+
 Veri seti iki parça: `Dataset1` ve `Dataset2`. Aynı ad iki parçada farklı görüntüler için kullanılmış, o yüzden ayrı klasörlerde duruyorlar.
 
 | Klasör | Görüntü | Etiket |
@@ -7,26 +9,23 @@ Veri seti iki parça: `Dataset1` ve `Dataset2`. Aynı ad iki parçada farklı g�
 | `Dataset1/labels` | 5364 | 6656 |
 | `Dataset2/labels` | 5555 | 7529 |
 
-Etiketler YOLO biçiminde. Eskiden XML'di, kutular aynı kaldı.
-
 ## Sınıflar
 
-| No | Sınıf | Dataset1 | Dataset2 |
-|---:|---|---:|---:|
-| 0 | Sola donulmez | 367 | 2243 |
-| 1 | Saga donulmez | 339 | 717 |
-| 2 | Giris olmayan yol | 588 | 1758 |
-| 3 | Park yeri | 502 | 1770 |
-| 4 | Park etmek yasaktir | 295 | 179 |
-| 5 | Dur | 505 | 0 |
-| 6 | Durak | 557 | 862 |
-| 7 | Tasit trafigine kapali yol | 388 | 0 |
-| 10 | Ileriden sola mecburi yon | 480 | 0 |
-| 11 | Ileriden saga mecburi yon | 500 | 0 |
-| 12 | Ileri ve saga mecburi yon | 510 | 0 |
-| 13 | Ileri ve sola mecburi yon | 432 | 0 |
-| 14 | Azami hiz sinirlamasi (20 km/saat) | 404 | 0 |
-| 15 | Hiz sinirlamasi sonu (20 km/saat) | 337 | 0 |
-| 16 | Azami hiz sinirlamasi (30 km/saat) | 452 | 0 |
-
-8 ve 9 kırmızı ve yeşil ışık için ayrılmış ama bu etiketlerde kullanılmamış.
+| No | Levha | Etiket |
+|---:|---|---:|
+| 1 | İleri Ve Sağa Mecburi Yön | 509 |
+| 12 | Sola Dönülmez | 2610 |
+| 14 | İleri Ve Sola Mecburi Yön | 430 |
+| 21 | Sağa Dönülmez | 1056 |
+| 25 | Park Etmek Yasaktır | 474 |
+| 30 | Girişi Olmayan Yol | 2365 |
+| 40 | Dur | 505 |
+| 44 | Taşıt Trafiğine Kapalı Yol | 372 |
+| 56 | Park Yeri | 2272 |
+| 57 | Durak | 1419 |
+| 59 | Azami Hız Sınırlaması 20 | 405 |
+| 60 | Azami Hız Sınırlaması 30 | 452 |
+| 66 | Hız Sınırlaması Sonu 20 | 338 |
+| 70 | İleriden Sola Mecburi Yön | 482 |
+| 71 | İleriden Sağa Mecburi Yön | 494 |
+| 74 | Duraklamak ve Park Etmek Yasaktır | 2 |

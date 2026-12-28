@@ -1,36 +1,26 @@
-Görüntüler ile label'lar aynı isimdedir.
-Yolo fotmatına uygun olarak class'ların indis numarası olarak kaydedilmiş ve aşağıdaki gibi belirtilmiştir.
+# Cukurova_Hidromobil
 
-0-Park
+1201 görüntü, 1763 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-1-Park Yasak
+## Sınıflar
 
-2-Durak
-
-3-Ileride Sol Mecburi
-
-4-Ileride Sag Mecburi
-
-5-Sola Donulmez
-
-6-Saga Donulmez
-
-7-Ileri ve Sol Mecburi
-
-8-Ileri ve Sag Mecburi
-
-9-Dur
-
-10-Hiz Siniri 30
-
-11-Hiz Siniri 20
-
-12-Yesil Isik
- 
-13-Kirmizi Isik
-
-14-Sari Isik
-
-15-Giris Yok
-
-16-Tasit Trafigine Kapali
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 1 | İleri Ve Sağa Mecburi Yön | 110 | 8 |
+| 12 | Sola Dönülmez | 155 | 5 |
+| 14 | İleri Ve Sola Mecburi Yön | 116 | 7 |
+| 21 | Sağa Dönülmez | 146 | 6 |
+| 25 | Park Etmek Yasaktır | 125 | 1 |
+| 30 | Girişi Olmayan Yol | 137 | 15 |
+| 40 | Dur | 103 | 9 |
+| 44 | Taşıt Trafiğine Kapalı Yol | 4 | 16 |
+| 56 | Park Yeri | 29 | 0 |
+| 57 | Durak | 29 | 2 |
+| 59 | Azami Hız Sınırlaması 20 | 35 | 11 |
+| 60 | Azami Hız Sınırlaması 30 | 42 | 10 |
+| 62 | Azami Hız Sınırlaması 50 | 3 | - |
+| 67 | Yeşil Işık | 503 | 12 |
+| 68 | Kırmızı Işık | 203 | 13 |
+| 69 | Sarı Işık | 19 | 14 |
+| 70 | İleriden Sola Mecburi Yön | 2 | 3 |
+| 71 | İleriden Sağa Mecburi Yön | 2 | 4 |

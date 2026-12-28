@@ -4,7 +4,7 @@
 
 ## Sınıflar
 
-| No | Sınıf |
-|---:|---|
-| 0 | dur |
-| 1 | azami hız 30 |
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 40 | Dur | 75 | 0 |
+| 60 | Azami Hız Sınırlaması 30 | 59 | 1 |

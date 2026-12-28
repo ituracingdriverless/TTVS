@@ -4,77 +4,75 @@
 
 ## Sınıflar
 
-| No | Sınıf |
-|---:|---|
-| 0 | 20 hiz siniri |
-| 1 | 30 hiz siniri |
-| 2 | 50 hiz siniri |
-| 3 | 60 hiz siniri |
-| 4 | 70 hiz siniri |
-| 5 | 80 hiz siniri |
-| 6 | 90 hiz siniri |
-| 7 | No image augmentation techniques were applied- |
-| 8 | ana yol tali yol kavsagi |
-| 9 | arac giremez |
-| 10 | dikkat |
-| 11 | donel kavsak |
-| 12 | dur |
-| 13 | durak |
-| 14 | duraklamak ve park etmek yasaktir |
-| 15 | dusuk banket |
-| 16 | eczane |
-| 17 | eds |
-| 18 | ehli hayvan gecebilir |
-| 19 | gevsek sev |
-| 20 | girisi olmayan yol |
-| 21 | gizli buzlanma |
-| 22 | hastane |
-| 23 | her iki yandan gidiniz |
-| 24 | hiz tumsegi |
-| 25 | iki taraftan daralan kaplama |
-| 26 | iki yonlu trafik |
-| 27 | iki yonlu yol |
-| 28 | ileri cikmaz yol |
-| 29 | ileri mecburi yon |
-| 30 | ileri ve sola mecburi yon |
-| 31 | isikli isaret cihazi |
-| 32 | jandarma |
-| 33 | kamyon giremez |
-| 34 | kasisli yol |
-| 35 | kaygan yol |
-| 36 | kopru basi levhasi |
-| 37 | motosiklet giremez |
-| 38 | okul gecidi |
-| 39 | onceligi olan yon |
-| 40 | ondeki tasiti gecmek yasaktir |
-| 41 | park etmek yasaktir |
-| 42 | park yeri |
-| 43 | refuj basi ek levhasi |
-| 44 | saga donulmez |
-| 45 | saga mecburi yon |
-| 46 | saga tehlikeli viraj |
-| 47 | saga ve sola mecburi yon |
-| 48 | sagdan ana yola giris |
-| 49 | sagdan daralan kaplama |
-| 50 | sagdan gidiniz |
-| 51 | serit duzenleme levhalari |
-| 52 | sola donulmez |
-| 53 | sola mecburi yon |
-| 54 | sola tehlikeli devamli viraj |
-| 55 | sola tehlikeli viraj |
-| 56 | soldan gidiniz |
-| 57 | tali yol |
-| 58 | tehlikeli viraj |
-| 59 | trafik elektronik denetleme |
-| 60 | tramvay hatti ile olusan kavsak |
-| 61 | tunel |
-| 62 | u donusu levhasi |
-| 63 | u donusu yapilmaz |
-| 64 | undefined |
-| 65 | ust gecit |
-| 66 | vahsi hayvan cikabilir |
-| 67 | yagis paneli yagmur levhasi |
-| 68 | yaya gecidi |
-| 69 | yol ver |
-| 70 | yolda calisma |
-| 71 | yuksekligi metreden fazla olan arac giremez |
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 0 | Kasisli Yol | 14 | 24, 34 |
+| 2 | Okul Geçidi (Mavi, B-14b) | 30 | - |
+| 4 | Sola Tehlikeli Viraj | 21 | 55 |
+| 5 | Yaya Geçidi (Mavi, B-14a) | 111 | 68 |
+| 6 | U Dönüşü Yapılmaz | 8 | 63 |
+| 7 | Hastane | 1 | 22 |
+| 9 | Ana Yol Tali Yol Kavşağı (T-22) | 78 | 8, 57 |
+| 11 | Yaya Geçidi (Üçgen, T-11) | 79 | - |
+| 12 | Sola Dönülmez | 33 | 52 |
+| 13 | Okul Geçidi (Üçgen, T-12) | 28 | 38 |
+| 14 | İleri Ve Sola Mecburi Yön | 4 | 30 |
+| 15 | Gizli Buzlanma | 2 | 21 |
+| 17 | Sağa Tehlikeli Viraj | 12 | 46 |
+| 18 | Sağdan Gidiniz | 24 | 50 |
+| 19 | Gabari (Yükseklik Sınırı) | 6 | 64, 71 |
+| 21 | Sağa Dönülmez | 10 | 44 |
+| 25 | Park Etmek Yasaktır | 5 | 41 |
+| 26 | Işıklı İşaret Cihazı | 29 | 31 |
+| 27 | Ada Etrafında Dönünüz | 15 | 11 |
+| 29 | İleri Çıkmaz Yol | 1 | 28 |
+| 30 | Girişi Olmayan Yol | 28 | 20 |
+| 32 | Sağdan Daralan Kaplama | 1 | 49 |
+| 34 | Yol Ver | 23 | 69 |
+| 37 | Öndeki Taşıtı Geçmek Yasaktır | 2 | 40 |
+| 38 | Dikkat | 4 | 10 |
+| 39 | Yolda Çalışma | 2 | 70 |
+| 40 | Dur | 28 | 12 |
+| 41 | İleri Mecburi Yön | 3 | 29 |
+| 42 | Kaygan Yol | 13 | 35 |
+| 43 | Sağa Mecburi Yön | 9 | 45 |
+| 47 | Kamyon Giremez | 2 | 33 |
+| 51 | İki Taraftan Daralan Kaplama | 3 | 25 |
+| 53 | Soldan Gidiniz | 1 | 56 |
+| 54 | Tehlikeli Viraj Yön Levhası | 27 | 58 |
+| 55 | Vahşi Hayvanlar Geçebilir | 2 | 66 |
+| 56 | Park Yeri | 1 | 42 |
+| 57 | Durak | 7 | 13 |
+| 59 | Azami Hız Sınırlaması 20 | 7 | 0, 64 |
+| 60 | Azami Hız Sınırlaması 30 | 25 | 1 |
+| 62 | Azami Hız Sınırlaması 50 | 90 | 2 |
+| 63 | Azami Hız Sınırlaması 60 | 3 | 3 |
+| 64 | Azami Hız Sınırlaması 70 | 32 | 4 |
+| 72 | Sağdan Ana Yola Giriş | 5 | 48 |
+| 73 | Her İki Yandan Gidiniz | 1 | 23 |
+| 74 | Duraklamak ve Park Etmek Yasaktır | 28 | 14 |
+| 75 | Sola Mecburi Yön | 1 | 53 |
+| 76 | Dönüş Adası Ek Levhası | 11 | 7 |
+| 77 | Refüj Başı Ek Levhası | 27 | 43 |
+| 79 | Dönel Kavşak (Üçgen, T-24) | 2 | - |
+| 80 | Yaya Üst Geçidi | 7 | 65 |
+| 81 | Sağa ve Sola Mecburi Yön | 1 | 47 |
+| 84 | Elektronik Denetleme Sistemi | 7 | 17, 59 |
+| 90 | U Dönüşü Levhası | 65 | 62 |
+| 91 | Sola Tehlikeli Devamlı Virajlar | 1 | 54 |
+| 94 | Azami Hız Sınırlaması 80 | 1 | 5 |
+| 96 | Azami Hız Sınırlaması 90 | 7 | 6 |
+| 99 | Gevşek Şev | 1 | 19 |
+| 102 | Ehli Hayvan Geçebilir | 12 | 18 |
+| 108 | İki Yönlü Yol | 4 | 26, 27 |
+| 109 | Düşük Banket | 2 | 15 |
+| 110 | Tünel | 1 | 61 |
+| 112 | Motosiklet Giremez | 1 | 37 |
+| 113 | Motorlu Taşıt Giremez | 3 | 9 |
+| 119 | Köprü Başı Levhası | 23 | 36 |
+| 120 | Şerit Düzenleme Levhası | 2 | 51 |
+| 128 | Jandarma | 2 | 32 |
+| 129 | Eczane | 1 | 16 |
+| 130 | Önceliği Olan Yön | 1 | 39 |
+| 131 | Tramvay Hattı ile Oluşan Kavşak | 2 | 60 |
+| 138 | Diğer Levha | 12 | 64, 67 |

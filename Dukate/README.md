@@ -1,8 +1,10 @@
-Veri setinin formatı YOLO için uygundur.
-502 tane etiketli fotoğraf bulunmaktadır. 
-Resimlerin etiketlenmesi şu şekildedir :
+# Dukate
 
-Sağa Dönülmez
-Durak
+502 görüntü, 502 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-Fotoğrafların etiketleri indislenmemiştir.
+## Sınıflar
+
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 21 | Sağa Dönülmez | 310 | 1 |
+| 57 | Durak | 192 | 0 |

@@ -1,31 +1,21 @@
-Dataset tek parça halindedir.
-Datasetin formatı YOLO için txt formatındadır. MakeSense.ai sitesi üzerinden YOLO formatında etiketlenmiştir.
-Sınıf isimleri belirtilmiştir.
-996 etiketli görüntü bulunmaktadır.
+# BeeM
 
-YOLO Class Names
+996 görüntü, 1289 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-0 - dur
+**Dikkat:** Etiketlerin yaklaşık yarısı görüntülerdeki levhalara denk gelmiyor. Düzelene kadar eğitimde kullanmayın.
 
-1 - durak
+## Sınıflar
 
-2 - ileri_sol
-
-3 - park
-
-4 - trafik_lamba
-
-5 - sag_yasak
-
-6 - ileri_sag
-
-7 - sol_yasak
-
-8 - ileriden_saga
-
-9-girilmez
-
-10-park_yasak
-
-11-ileriden_sola
-
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 1 | İleri Ve Sağa Mecburi Yön | 95 | 6 |
+| 12 | Sola Dönülmez | 109 | 7 |
+| 14 | İleri Ve Sola Mecburi Yön | 115 | 2 |
+| 21 | Sağa Dönülmez | 103 | 5 |
+| 25 | Park Etmek Yasaktır | 137 | 10 |
+| 30 | Girişi Olmayan Yol | 107 | 9 |
+| 40 | Dur | 144 | 0 |
+| 45 | Trafik Lambası (Rengi Belirtilmemiş) | 253 | 4 |
+| 56 | Park Yeri | 115 | 3 |
+| 57 | Durak | 108 | 1 |
+| 70 | İleriden Sola Mecburi Yön | 3 | 11 |

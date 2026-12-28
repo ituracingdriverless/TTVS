@@ -1,24 +1,32 @@
-# Veri Seti
-0:3mOmegaDirek
-1:T-33aTehlikeliViraj
-2:TT-29a-30AzamiHizSinirlamasi
-3:Delinator
-4:SacLevha
-5:TT-2Dur
-6:TT-35dileriveSagMecburiYon
-7:T-22bAnayolSagdanTaliYol
-8:B-14aYayaGecidi
-9:TT-36aSagdanGidiniz
-10:T-1bSolaTehlikeliViraj
-11:T-22aAnayolTaliyolciftli
-12:T-35DonusAdasicavus
-13:TT-35eileriSolaMecburiYon
-14:T-24DonelKavsakYaklasimi
-15:TT-1Yolver
-16:TT-37Adaetrafindadonunuz
-17:T-33fOnarimYaklasimLevhasi
-18:T-7KasisliYol
-19:Yonlevhasi40x160
-20:T-31bKopruBasiLevhasi_Sol_
-21:T-2bSolaTehlikeliDevamliViraj
-22:TT-27ondekiTasitiGecmekYasaktir
+# İLTELİS
+
+1811 görüntü, 2554 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
+
+## Sınıflar
+
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 0 | Kasisli Yol | 52 | 18 |
+| 1 | İleri Ve Sağa Mecburi Yön | 10 | 6 |
+| 4 | Sola Tehlikeli Viraj | 14 | 10 |
+| 5 | Yaya Geçidi (Mavi, B-14a) | 349 | 8 |
+| 9 | Ana Yol Tali Yol Kavşağı (T-22) | 114 | 7, 11 |
+| 14 | İleri Ve Sola Mecburi Yön | 16 | 13 |
+| 17 | Sağa Tehlikeli Viraj | 2 | - |
+| 18 | Sağdan Gidiniz | 34 | 9 |
+| 23 | Yön Levhası | 68 | 19 |
+| 27 | Ada Etrafında Dönünüz | 11 | 16 |
+| 34 | Yol Ver | 31 | 15 |
+| 37 | Öndeki Taşıtı Geçmek Yasaktır | 13 | 22 |
+| 40 | Dur | 266 | 5 |
+| 54 | Tehlikeli Viraj Yön Levhası | 128 | 1 |
+| 60 | Azami Hız Sınırlaması 30 | 73 | 2 |
+| 61 | Azami Hız Sınırlaması 40 | 3 | 2 |
+| 76 | Dönüş Adası Ek Levhası | 25 | 12 |
+| 79 | Dönel Kavşak (Üçgen, T-24) | 28 | 14 |
+| 87 | Onarım Yaklaşım Levhası | 13 | 17 |
+| 91 | Sola Tehlikeli Devamlı Virajlar | 7 | 21 |
+| 119 | Köprü Başı Levhası | 14 | 20 |
+| 135 | Omega Direk | 1066 | 0 |
+| 136 | Sac Levha | 202 | 4 |
+| 137 | Delinatör | 15 | 3 |

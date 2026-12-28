@@ -4,16 +4,16 @@
 
 ## Sınıflar
 
-| No | Sınıf |
-|---:|---|
-| 0 | kasisli yol |
-| 1 | bir sonraki kavsaktan gir |
-| 2 | buzlanma |
-| 3 | yaya gecidi |
-| 4 | trafikisiklari |
-| 5 | ileri veya sola gidis |
-| 6 | 30km hiz siniri |
-| 7 | 50km hiz siniri |
-| 8 | 70km hiz siniri |
-| 9 | yolver |
-| 10 | sagdan gidiniz |
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 0 | Kasisli Yol | 43 | 0 |
+| 5 | Yaya Geçidi (Mavi, B-14a) | 99 | 3 |
+| 9 | Ana Yol Tali Yol Kavşağı (T-22) | 65 | 1 |
+| 14 | İleri Ve Sola Mecburi Yön | 66 | 5 |
+| 15 | Gizli Buzlanma | 32 | 2 |
+| 18 | Sağdan Gidiniz | 92 | 10 |
+| 26 | Işıklı İşaret Cihazı | 62 | 4 |
+| 34 | Yol Ver | 52 | 9 |
+| 60 | Azami Hız Sınırlaması 30 | 30 | 6 |
+| 62 | Azami Hız Sınırlaması 50 | 52 | 7 |
+| 64 | Azami Hız Sınırlaması 70 | 20 | 8 |

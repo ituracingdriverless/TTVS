@@ -1,78 +1,44 @@
-# DATASET
+# GobeklitepeOSAT
 
-* Dataset tek parça halindedir.
-* Datasetin formatı YOLO için txt formatındadır.
-* Sınıf isimleri belirtilmiştir.
+550 görüntü, 744 etiket. Etiketler YOLO biçiminde, `labels` klasöründe.
 
-744 etiket ve 550 görüntü bulunmaktadır.
+## Sınıflar
 
-
-### YOLO Class Names
-
-0 - park
-
-1 - parkYasak
-
-2 - durak
-
-3 - solaMecburiYon
-
-4 - sagaMecburiYon
-
-5 - solaDonulmez
-
-6 - sagaDonulmez
-
-7 - ileriSol
-
-8 - ileriSag
-
-9 - dur
-
-10 - 30HizSiniri
-
-11 - 20HizSiniri
-
-12 - yesilTrafikIsigi
-
-13 - kirmiziTrafikIsigi
-
-14 - sariTrafikIsigi
-
-15 - girisYok
-
-16 - parkVeDurmakYasak
-
-17 - kavsak
-
-18 – yolverKavsaktakilerine
-
-19 - yayaGecidi (Mavi)
-
-20 – trafikIsigi
-
-21 – anayolTaliYolKavsagi
-
-22 - sagdanBirlesenTaliYol
-
-23 – soldanBirlesenTaliYol
-
-24 – kasisliYol
-
-25 – refujBasiSag
-
-26 - ikiYonluTrafik(kirmizi)
-
-27 – uDonusuYapilmaz
-
-28 – dusukBanket
-
-29 – donusAdasiEk
-
-30 - yayaGecidi(kirmizi)
-
-31 – hastane
-
-32 - 30HizSiniri(okulBolgesi)
-
-33 – okulGecidi
+| No | Levha | Etiket | `v1` etiketindeki no |
+|---:|---|---:|---:|
+| 0 | Kasisli Yol | 10 | 24 |
+| 1 | İleri Ve Sağa Mecburi Yön | 30 | 8 |
+| 2 | Okul Geçidi (Mavi, B-14b) | 1 | 33 |
+| 4 | Sola Tehlikeli Viraj | 1 | 3 |
+| 5 | Yaya Geçidi (Mavi, B-14a) | 33 | 19 |
+| 6 | U Dönüşü Yapılmaz | 3 | 27 |
+| 7 | Hastane | 3 | 31 |
+| 9 | Ana Yol Tali Yol Kavşağı (T-22) | 34 | 21, 22, 23 |
+| 11 | Yaya Geçidi (Üçgen, T-11) | 34 | 30 |
+| 12 | Sola Dönülmez | 68 | 5 |
+| 14 | İleri Ve Sola Mecburi Yön | 39 | 7 |
+| 17 | Sağa Tehlikeli Viraj | 1 | 4 |
+| 18 | Sağdan Gidiniz | 14 | 4 |
+| 21 | Sağa Dönülmez | 42 | 6 |
+| 25 | Park Etmek Yasaktır | 50 | 1 |
+| 26 | Işıklı İşaret Cihazı | 11 | 20 |
+| 27 | Ada Etrafında Dönünüz | 13 | 17 |
+| 30 | Girişi Olmayan Yol | 49 | 15 |
+| 34 | Yol Ver | 21 | 18 |
+| 40 | Dur | 54 | 9 |
+| 43 | Sağa Mecburi Yön | 12 | 4 |
+| 53 | Soldan Gidiniz | 1 | 3 |
+| 56 | Park Yeri | 19 | 0 |
+| 57 | Durak | 10 | 2 |
+| 59 | Azami Hız Sınırlaması 20 | 9 | 11 |
+| 60 | Azami Hız Sınırlaması 30 | 43 | 10, 32 |
+| 62 | Azami Hız Sınırlaması 50 | 8 | 34 |
+| 67 | Yeşil Işık | 26 | 12 |
+| 68 | Kırmızı Işık | 27 | 13 |
+| 69 | Sarı Işık | 9 | 14 |
+| 74 | Duraklamak ve Park Etmek Yasaktır | 27 | 16 |
+| 75 | Sola Mecburi Yön | 3 | 3 |
+| 76 | Dönüş Adası Ek Levhası | 31 | 29 |
+| 77 | Refüj Başı Ek Levhası | 6 | 25 |
+| 108 | İki Yönlü Yol | 1 | 26 |
+| 109 | Düşük Banket | 1 | 28 |
