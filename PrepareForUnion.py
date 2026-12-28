@@ -29,7 +29,7 @@ PrefixFileName(commonPath + "BURST/labels", "BUR")
 PrefixFileName(commonPath + "YTU-AESK", "YTU")
 PrefixFileName(commonPath + "YTU-AESK/labels", "YTU")
 PrefixFileName(commonPath + "ITU-RacingDriverless", "ITU")
-PrefixFileName(commonPath + "ITU-RacingDriverless/yoloLabels", "ITU")
+PrefixFileName(commonPath + "ITU-RacingDriverless/labels", "ITU")
 PrefixFileName(commonPath + "GTU/Dataset1", "GTU1_")
 PrefixFileName(commonPath + "GTU/Dataset1/labels", "GTU1_")
 PrefixFileName(commonPath + "GTU/Dataset2", "GTU2_")
@@ -831,13 +831,13 @@ ConvertYolo(commonPath + "Feslegen/labels", Feslegen)
 ConvertYolo(commonPath + "GTU/Dataset1/labels", GTU1)
 ConvertYolo(commonPath + "GTU/Dataset2/labels", GTU1)
 
-ConvertYolo(commonPath + "ITU-RacingDriverless/yoloLabels", ITU_RacingDriverless)
+ConvertYolo(commonPath + "ITU-RacingDriverless/labels", ITU_RacingDriverless)
 
-ConvertYolo(commonPath + "KU-AIRS-Spark/Dataset", KU_AIRS_Spark)
+ConvertYolo(commonPath + "KU-AIRS-Spark/labels", KU_AIRS_Spark)
 
 ConvertYolo(commonPath + "YTU-AESK/labels", YTU_AESK)
 
-ConvertYolo(commonPath + "savhascelik/Labels-YOLO", savhascelik)
+ConvertYolo(commonPath + "savhascelik/labels", savhascelik)
 
 ConvertYolo(commonPath + "Acar/labels", Acar)
 
@@ -847,11 +847,10 @@ ConvertYolo(commonPath + "GumusArge/labels", GumusArge)
 
 #ConvertYolo(commonPath + "ITU-GAE/labels", ITU_GAE)   Dataset classlarında hata var. 
 
-ConvertYolo(commonPath + "Kasva/gercekdata1-labels/labels", Kasva)
-ConvertYolo(commonPath + "Kasva/gercekdata2-labels/labels", Kasva)
-ConvertYolo(commonPath + "Kasva/sim_labels/labels", Kasva)
+ConvertYolo(commonPath + "Kasva/gercekdata/labels", Kasva)
+ConvertYolo(commonPath + "Kasva/sim/labels", Kasva)
 
-ConvertYolo(commonPath + "Kızıl-Elma/Etiketler", Kızıl_Elma)
+ConvertYolo(commonPath + "Kızıl-Elma/labels", Kızıl_Elma)
 
 ConvertYolo(commonPath + "RACLAB-Sigun/labels", RACLAB_Sigun)
 

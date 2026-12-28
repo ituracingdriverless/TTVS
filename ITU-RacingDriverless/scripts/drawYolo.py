@@ -3,7 +3,7 @@ from os.path import isfile,join
 import cv2
 
 path = '/home/limon/workspace/datasets/trafficLabels/'
-Read_path = path + 'yoloLabels/'
+Read_path = path + 'labels/'
 img_path = path + 'images/'
 
 for f in listdir(Read_path):
