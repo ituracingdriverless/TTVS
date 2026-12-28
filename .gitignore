@@ -1,2 +1,14 @@
 .DS_Store
-Biruni Üni -Gencer/nakşi.zip
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+__pycache__/
+
+# Görüntüler ve arşivler Drive'a yüklenir
+*.jpg
+*.jpeg
+*.png
+*.zip
+*.rar
+*.7z
