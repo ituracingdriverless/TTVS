@@ -5,50 +5,38 @@
 | Class ID | Class Name                    |
 |----------|-------------------------------|
 | 0        | kasisli yol                   |
-| 1        | yaya gecidine yaklasma       |
-| 2        | ana_yol_tali_yol              |
-| 3        | dur                            |
-| 4        | durak                          |
-| 5        | durmak_park_yasak             |
-| 6        | dusuk_banket                  |
-| 7        | giris_yok                     |
-| 8        | ileri_ve_saga_mecburi         |
-| 9        | ileri_ve_sola_mecburi         |
-| 10       | park_yasak                    |
-| 11       | park_yeri                     |
-| 12       | saga_donus_yasak              |
-| 13       | saga_tehlikeli_viraj          |
-| 14       | sola_donus_yasak              |
-| 15       | sola_tehlikeli_viraj          |
-| 16       | trafik_isigi                  |
-| 17       | yaya_gecidi                   |
-| 18       | 30km-h_sinir                  |
-| 19       | saga_mecburi                  |
-| 20       | okul gecidine yaklasma        |
-| 21       | okul gecidi                   |
-| 22       | iki yönlü trafik              |
-| 23       | dikkat                        |
-| 24       | yol ver                       |
-| 25       | giris olmayan yol             |
-| 26       | saga donulmez                 |
-| 27       | sola donulmez                 |
-| 28       | u donusu yasak                |
-| 29       | azami hiz 20                  |
-| 30       | azami hiz 30                  |
-| 31       | azami hiz 50                  |
-| 32       | saga mecburi yon              |
-| 33       | sola mecburi yon              |
-| 34       | ileri ve saga mecburi yon     |
-| 35       | ileri ve sola mecburi yon     |
-| 36       | kirmizi isik                  |
-| 37       | sari isik                     |
-| 38       | yesil isik                    |
-| 39       | sagdan gidiniz                |
-| 40       | soldan gidiniz                |
-| 41       | tek yon                       |
-| 42       | park yeri taksi               |
-| 43       | ana yol tali kavsagi          |
-| 44       | saga ve sola mecburi yon      |
-| 45       | ada etrafinda donunuz         |
-| 46       | donel kavsak                  |
----
+| 1        | yaya gecidine yaklasma        |
+| 2        | okul gecidine yaklasma        |
+| 3        | yaya gecidi                   |
+| 4        | okul gecidi                   |
+| 5        | trafik isigi                  |
+| 6        | iki yönlü trafik              |
+| 7        | dikkat                        |
+| 8        | yol ver                       |
+| 9        | dur                           |
+| 10       | giris olmayan yol             |
+| 11       | saga donulmez                 |
+| 12       | sola donulmez                 |
+| 13       | u donusu yasak                |
+| 14       | azami hiz 20                  |
+| 15       | azami hiz 30                  |
+| 16       | azami hiz 50                  |
+| 17       | saga mecburi yon              |
+| 18       | sola mecburi yon              |
+| 19       | ileri ve saga mecburi yon     |
+| 20       | ileri ve sola mecburi yon     |
+| 21       | durak                         |
+| 22       | park yasak                    |
+| 23       | duraklamak ve park etmek yasak |
+| 24       | kirmizi isik                  |
+| 25       | sari isik                     |
+| 26       | yesil isik                    |
+| 27       | sagdan gidiniz                |
+| 28       | soldan gidiniz                |
+| 29       | tek yon                       |
+| 30       | park yeri taksi               |
+| 31       | park yeri                     |
+| 32       | ana yol tali kavsagi          |
+| 33       | saga ve sola mecburi yon      |
+| 34       | ada etrafinda donunuz         |
+| 35       | donel kavsak                  |
