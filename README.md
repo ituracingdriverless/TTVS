@@ -16,36 +16,163 @@ Merak etmeyin, levha satın almanıza gerek yok. Google Haritalar üzerinden tü
 
 ## Veri setine nasıl katkıda bulunurum?
 
-1. Bize yazın: [ituracingdriverless@gmail.com](mailto:ituracingdriverless@gmail.com). Drive'da size bir yükleme klasörü açalım.
-1. Görüntülerinizi bu klasöre yükleyin.
-1. Bu depoyu (repository) forklayın ve takımınızın adıyla bir klasör açın:
+Kısaca: bize mail atıyorsunuz, görüntüleri Drive'a, etiketleri GitHub'a yüklüyorsunuz. Aşağıda takım adı olarak `OrnekTakim` kullandık, siz kendi takımınızın adını yazın.
+
+### 1. Bize yazın
+
+[ituracingdriverless@gmail.com](mailto:ituracingdriverless@gmail.com) adresine takımınızın adını, yaklaşık kaç görüntünüz olduğunu ve Drive'da kullanacağınız Google hesabını yazın. Size bir yükleme klasörü açıp linkini gönderelim.
+
+### 2. Görüntüleri adlandırın
+
+Her görüntünün adı farklı olsun. Türkçe karakter ve boşluk kullanmayın, takım adınızla başlatmanız yeterli:
+
+```
+ornektakim_0001.jpg
+ornektakim_0002.jpg
+```
+
+Adları etiketlemeye başlamadan önce verin. Etiket ve görüntü birbirini adından bulur, sonradan sadece birinin adı değişirse eşleşme bozulur.
+
+### 3. Etiketleyin
+
+[LabelImg](https://github.com/HumanSignal/labelImg), [makesense.ai](https://www.makesense.ai) ya da [CVAT](https://www.cvat.ai) gibi bir programla görüntüdeki her levhayı ve trafik ışığını kutu içine alın, sonucu **YOLO** biçiminde kaydedin.
+
+Her görüntü için aynı adda bir `.txt` dosyası oluşur: `ornektakim_0001.jpg` için `ornektakim_0001.txt`. Dosyada her satır bir kutudur. İki levha olan bir görüntünün etiketi, son haliyle şöyle görünür:
+
+```
+40 0.500000 0.333333 0.062500 0.111111
+12 0.750000 0.400000 0.050000 0.088889
+```
+
+Beş sayı sırasıyla sınıf numarası, kutunun merkezinin x ve y konumu, genişliği ve yüksekliğidir. Son dördü piksel değil, görüntünün boyutuna orandır, o yüzden 0 ile 1 arasında olur.
+
+İlk satırın hesabı, 1280x720 bir görüntüde sol üst köşesi (600, 200), sağ alt köşesi (680, 280) olan "Dur" levhası için:
+
+| Değer | Hesap | Sonuç |
+|---|---|---:|
+| Sınıf | `siniflar.yaml` içinde "Dur" | 40 |
+| x merkez | (600 + 680) / 2 / 1280 | 0.500000 |
+| y merkez | (200 + 280) / 2 / 720 | 0.333333 |
+| Genişlik | (680 - 600) / 1280 | 0.062500 |
+| Yükseklik | (280 - 200) / 720 | 0.111111 |
+
+Bu hesabı etiketleme programı sizin yerinize yapar. Sizin dikkat etmeniz gereken sınıf numarası, onu 6. adımda düzelteceğiz.
+
+### 4. Görüntüleri Drive'a yükleyin
+
+Görüntüleri size gönderdiğimiz klasöre zip yapmadan yükleyin. Adları etiketlerle aynı olmalı.
+
+### 5. Etiketleri GitHub'a hazırlayın
+
+Bilgisayarınızda [Git](https://git-scm.com/downloads) ve [Python](https://www.python.org/downloads/) kurulu olmalı. Mac ve Linux'ta komutlardaki `python` yerine `python3` yazın. Daha önce pull request açmadıysanız önce [bu videoyu](https://youtu.be/N_qEmSRsFlI) izleyin.
+
+1. Bu sayfanın sağ üstündeki **Fork** düğmesine basın. Depo kendi hesabınıza kopyalanır.
+2. Kopyayı bilgisayarınıza indirin. Depoda 60 binden fazla dosya var, bu komutlar sadece size gerekenleri indirir. `KULLANICI` yerine GitHub kullanıcı adınızı yazın:
+
     ```
-    TakımAdı/
-      README.md
-      labels/
-        goruntu1.txt
-        goruntu2.txt
+    git clone --filter=blob:none --sparse https://github.com/KULLANICI/TTVS.git
+    cd TTVS
+    git sparse-checkout set araclar OrnekTakim
+    git switch -c ornek-takim
     ```
-1. Etiketleri YOLO biçiminde `labels` klasörüne koyun. Her satır bir kutu: `sınıf x_merkez y_merkez genişlik yükseklik`. Koordinatlar 0 ile 1 arasında olmalı.
-1. Etiket ve görüntü aynı adı taşımalı: `goruntu1.jpg` için `goruntu1.txt`.
-1. Sınıf numaralarını [siniflar.yaml](siniflar.yaml) dosyasından alın. Levhanız listede yoksa listenin sonuna ekleyin.
-1. `README.md` içine takımınızı ve görüntüleri nerede çektiğinizi kısaca yazın.
-1. Pull request açın. Etiketler otomatik kontrol edilir, hata çıkarsa düzeltip aynı branch'e göndermeniz yeterli.
 
-Görüntüleri ve zip dosyalarını depoya koymayın, onlar Drive'da duruyor.
+3. `TTVS` klasörünün içinde takımınız için bir klasör açın ve etiketleri `labels` klasörüne koyun:
 
-Göndermeden önce kendiniz de kontrol edebilirsiniz: `python araclar/etiket_kontrol.py`
+    ```
+    TTVS/
+      OrnekTakim/
+        README.md
+        labels/
+          ornektakim_0001.txt
+          ornektakim_0002.txt
+          ...
+    ```
 
-Daha önce PR yapmamış iseniz lütfen [tıklayın](https://youtu.be/N_qEmSRsFlI).
-<h4>Eklediğiniz görüntüler ve etiketler gözden geçirildikten sonra <b>veri setinin tamamına</b> erişiminiz sağlanacaktır.</h4>
+4. Klasörünüzdeki `README.md` dosyasına takımınızı ve görüntüleri nerede çektiğinizi yazın. Birkaç cümle yeter:
+
+    ```
+    # Örnek Takım
+
+    512 görüntü, 803 etiket.
+
+    Görüntüler 2026 baharında Kocaeli'de telefonla çekildi.
+    ```
+
+Görüntüleri ve zip dosyalarını buraya koymayın, onların yeri Drive.
+
+### 6. Sınıf numaralarını çevirin
+
+Etiketleme programları sınıflara sizin eklediğiniz sırayla 0, 1, 2 diye numara verir. LabelImg bu sırayı `classes.txt` dosyasına yazar, ilk satır 0'dır. Bu veri setinde ise her levhanın numarası [siniflar.yaml](siniflar.yaml) dosyasında yazar ve bütün takımlarda aynıdır. Örneğin:
+
+| Levha | Sizin numaranız | Ortak numara |
+|---|---:|---:|
+| Dur | 0 | 40 |
+| Durak | 1 | 57 |
+| Sola Dönülmez | 2 | 12 |
+
+Levhanız `siniflar.yaml` içinde yoksa önce listenin en sonuna, sıradaki numarayla ekleyin. Var olan numaraları değiştirmeyin.
+
+Bu örnekte çevirme komutu şöyle olur:
+
+```
+python araclar/numara_cevir.py OrnekTakim/labels 0=40 1=57 2=12
+```
+
+Komut sonunda hangi levhadan kaç kutu olduğunu yazar, beklediğiniz gibi mi diye bakın. Sadece bir kere çalıştırın. Etiketlerken zaten ortak numaraları kullandıysanız bu adımı atlayın.
+
+### 7. Kontrol edip gönderin
+
+```
+git add .
+git commit -m "OrnekTakim etiketleri eklendi"
+python araclar/etiket_kontrol.py
+```
+
+Git ilk commit'te adınızı ve mailinizi sorarsa ekranda yazan iki `git config` komutunu kendi bilgilerinizle çalıştırıp devam edin. "LF will be replaced by CRLF" uyarıları sorun değil.
+
+Kontrol "Sorun yok." diyorsa gönderin:
+
+```
+git push -u origin ornek-takim
+```
+
+Hata varsa hangi dosyanın hangi satırında olduğu yazar. Düzeltip bu adımdaki komutları yeniden çalıştırın. Sık çıkanlar:
+
+| Mesaj | Ne yapmalı |
+|---|---|
+| Satırda 5 değer olmalı | Etiketler poligon olarak kaydedilmiş olabilir, kutu olarak yeniden dışa aktarın |
+| Koordinatlar 0 ile 1 arasında olmalı | Koordinatlar piksel olarak kaydedilmiş, YOLO biçimini seçin |
+| ... numaralı sınıf siniflar.yaml dosyasında yok | 6. adımdaki gibi numarayı çevirin ya da levhayı listeye ekleyin |
+| Sınıf listesi siniflar.yaml dosyasında, bu dosyayı silin | LabelImg'in oluşturduğu `classes.txt` dosyasını silin |
+| En az 500 etiketli görüntü lazım | Eksik etiketleri `labels` klasörüne ekleyin |
+
+### 8. Pull request açın
+
+GitHub'da kendi kopyanızın sayfasına girip **Compare & pull request** düğmesine basın. Açıklamaya mailde yazdığınız takım adını ve kaç görüntü yüklediğinizi yazın.
+
+Aynı kontrol PR'da otomatik çalışır. İlk PR'ınızsa bizim başlatmamız gerekebilir. Kırmızı çarpı çıkarsa yeni PR açmayın, düzeltip aynı branch'e gönderin, kontrol yeniden çalışır.
+
+<h4>Görüntüleri ve etiketleri gözden geçirip PR'ınızı birleştirdikten sonra <b>veri setinin tamamına</b> erişiminizi açarız.</h4>
+
+## Veri setini nasıl kullanırım?
+
+Erişiminiz açılınca Drive'daki `TTVS` klasörünü indirin, içindeki zip ve rar dosyalarını kendi takım klasörlerine açın. Etiketler için bu depoyu da indirin (`git clone https://github.com/ituracingdriverless/TTVS.git`).
+
+Görüntüler Drive'da, etiketler burada olduğu için ikisini birleştiren bir script var. Görüntüler `D:/TTVS` klasöründeyse, indirdiğiniz deponun içinde şunu çalıştırın:
+
+```
+python araclar/birlestir.py D:/TTVS D:/ttvs-egitim
+```
+
+`D:/ttvs-egitim` içinde eğitime hazır `images` ve `labels` klasörleriyle `data.yaml` oluşur. Script her takım için görüntüsü bulunamayan etiketlerin sayısını da yazar. Bazı eski takımların görüntüleri elimizde yok, onlarda bu sayı yüksek çıkar.
+
+`data.yaml` eğitim ve doğrulama için aynı klasörü gösterir. Eğitime başlamadan önce doğrulama için ayrı görüntü ayırın.
 
 --------------------------------
 
 ## Katılımcılar
 
 Bütün takımlar [siniflar.yaml](siniflar.yaml) dosyasındaki ortak sınıf numaralarını kullanıyor. Eski numaralar ve eski klasör düzeni [v1](https://github.com/ituracingdriverless/TTVS/tree/v1) etiketinde.
-
-Görüntüleri Drive'dan indirdikten sonra eğitime hazır tek klasör için: `python araclar/birlestir.py <görüntüler> <çıktı>`
 
 
 | Katılımcı | Görüntü | Etiket |
