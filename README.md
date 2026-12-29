@@ -189,7 +189,7 @@ Bütün takımlar [siniflar.yaml](siniflar.yaml) dosyasındaki ortak sınıf num
 | [Atilim Racing-AV](Atilim%20Racing-AV) | 544 | 1204 |
 | [BOUN BURST](BURST) | 510 | 511 |
 | [Basarsoft](Basarsoft) | 1097 | 1315 |
-| [BeeM](BeeM) | 996 | 1289 |
+| [BeeM](BeeM) | 996 | 1293 |
 | [BeeRide](BeeRide) | 514 | 531 |
 | [Bilkent BPC Turtle](Bilkent_BPC_Turtle) | 520 | 520 |
 | [Biruni Üni -Gencer](Biruni%20%C3%9Cni%20-Gencer) | 125 | 134 |
@@ -251,7 +251,7 @@ Bütün takımlar [siniflar.yaml](siniflar.yaml) dosyasındaki ortak sınıf num
 | [İLTELİS](%C4%B0LTEL%C4%B0S) | 1811 | 2554 |
 | [İTÜ EV](%C4%B0T%C3%9C%20EV) | 469 | 907 |
 | [İYTE BoldPilot](%C4%B0YTE_BoldPilot) | 500 | 500 |
-| **Toplam** | **61023** | **86455** |
+| **Toplam** | **61023** | **86459** |
 
 
 ![ITU Racing Driverless](https://avatars0.githubusercontent.com/u/60224556?s=200&v=4 "ITU Racing Driverless")
