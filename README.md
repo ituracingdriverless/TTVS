@@ -235,7 +235,7 @@ Bütün takımlar [siniflar.yaml](siniflar.yaml) dosyasındaki ortak sınıf num
 | [TEAM-Biruni](TEAM-Biruni) | 520 | 782 |
 | [Team IMU](TEAM-IMU) | 520 | 583 |
 | [TTTech Auto Turkey](TTTechAuto) | 515 | 1064 |
-| [TrafficEye](TrafficEye) | 506 | 1210 |
+| [TrafficEye](TrafficEye) | 506 | 1344 |
 | [UTF-8](UTF-8) | 978 | 1108 |
 | [UludagOTAGG](UludagOTAGG) | 500 | 1222 |
 | [VoltaTeam](VoltaTeam) | 593 | 1103 |
@@ -250,7 +250,7 @@ Bütün takımlar [siniflar.yaml](siniflar.yaml) dosyasındaki ortak sınıf num
 | [SavHascelik](savhascelik) | 502 | 1668 |
 | [İLTELİS](%C4%B0LTEL%C4%B0S) | 1811 | 2554 |
 | [İYTE BoldPilot](%C4%B0YTE_BoldPilot) | 500 | 500 |
-| **Toplam** | **60554** | **85414** |
+| **Toplam** | **60554** | **85548** |
 
 
 ![ITU Racing Driverless](https://avatars0.githubusercontent.com/u/60224556?s=200&v=4 "ITU Racing Driverless")
