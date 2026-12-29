@@ -249,8 +249,9 @@ Bütün takımlar [siniflar.yaml](siniflar.yaml) dosyasındaki ortak sınıf num
 | [moruex](moruex) | 512 | 1198 |
 | [SavHascelik](savhascelik) | 502 | 1668 |
 | [İLTELİS](%C4%B0LTEL%C4%B0S) | 1811 | 2554 |
+| [İTÜ EV](%C4%B0T%C3%9C%20EV) | 469 | 907 |
 | [İYTE BoldPilot](%C4%B0YTE_BoldPilot) | 500 | 500 |
-| **Toplam** | **60554** | **85548** |
+| **Toplam** | **61023** | **86455** |
 
 
 ![ITU Racing Driverless](https://avatars0.githubusercontent.com/u/60224556?s=200&v=4 "ITU Racing Driverless")
