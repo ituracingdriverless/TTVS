@@ -13,7 +13,6 @@ import sys
 import unicodedata
 
 UZANTI = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
-ATLA = {"BeeM"}  # etiketlerin yarısı görüntülerle eşleşmiyor, düzelince buradan çıkarın
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -51,7 +50,7 @@ def main():
         os.makedirs(os.path.join(cikti, d), exist_ok=True)
 
     print(f"{'Takım':32} {'Etiket':>7} {'Görüntüsü yok':>14}")
-    for takim in sorted(set(os.listdir(REPO)) - ATLA):
+    for takim in sorted(os.listdir(REPO)):
         toplam = eksik = 0
         for klasor, _, dosyalar in os.walk(os.path.join(REPO, takim)):
             if os.path.basename(klasor) != "labels":
