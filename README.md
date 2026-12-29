@@ -208,7 +208,7 @@ Bütün takımlar [siniflar.yaml](siniflar.yaml) dosyasındaki ortak sınıf num
 | [GobeklitepeOSAT](GobeklitepeOSAT) | 550 | 744 |
 | [GumusArge](GumusArge) | 503 | 646 |
 | [HK Tech](HK-Tech) | 1134 | 2246 |
-| [HUMA](HUMA) | 737 | 920 |
+| [HUMA](HUMA) | 716 | 883 |
 | [HUNKAR](HUNKAR) | 570 | 599 |
 | [ISA REVO](ISA_REVO) | 500 | 521 |
 | [ITU GAE](ITU-GAE) | 600 | 954 |
@@ -250,7 +250,7 @@ Bütün takımlar [siniflar.yaml](siniflar.yaml) dosyasındaki ortak sınıf num
 | [SavHascelik](savhascelik) | 502 | 1668 |
 | [İLTELİS](%C4%B0LTEL%C4%B0S) | 1811 | 2554 |
 | [İYTE BoldPilot](%C4%B0YTE_BoldPilot) | 500 | 500 |
-| **Toplam** | **60575** | **85451** |
+| **Toplam** | **60554** | **85414** |
 
 
 ![ITU Racing Driverless](https://avatars0.githubusercontent.com/u/60224556?s=200&v=4 "ITU Racing Driverless")

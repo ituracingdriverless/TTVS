@@ -16,8 +16,8 @@ Her levha kendi klasöründe, çünkü aynı ad birkaç klasörde geçiyor. Bir 
 
 | No | Levha | Etiket |
 |---:|---|---:|
-| 12 | Sola Dönülmez | 377 |
-| 21 | Sağa Dönülmez | 329 |
+| 12 | Sola Dönülmez | 378 |
+| 21 | Sağa Dönülmez | 328 |
 | 27 | Ada Etrafında Dönünüz | 608 |
 | 67 | Yeşil Işık | 179 |
 | 68 | Kırmızı Işık | 107 |
